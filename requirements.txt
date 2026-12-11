@@ -1,0 +1,14 @@
+jupyterlab
+nbclient
+nbconvert
+ipykernel
+google-genai
+pandas
+numpy
+matplotlib
+seaborn
+splunk-sdk
+stix2
+pyyaml
+python-dotenv
+requests

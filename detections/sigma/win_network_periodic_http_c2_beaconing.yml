@@ -1,0 +1,25 @@
+title: Periodic HTTP C2 Beaconing from Script Interpreters
+id: 2e9b6d13-8c4a-4f5e-9b99-6d4e1a3c1008
+status: test
+description: Detects repeated outbound HTTP/HTTPS connections initiated by powershell.exe to ports 8000 or 443 indicative of periodic C2 beaconing.
+author: Zulfikar (SOC AI Threat Hunting Team)
+date: 2026-12-11
+references:
+  - https://attack.mitre.org/techniques/T1071/001/
+tags:
+  - attack.command_and_control
+  - attack.t1071.001
+logsource:
+  category: network_connection
+  product: windows
+detection:
+  selection:
+    Initiated: 'true'
+    Image|endswith: '\powershell.exe'
+    DestinationPort:
+      - 8000
+      - 443
+  condition: selection
+falsepositives:
+  - Authorized PowerShell package repository downloads or monitoring probes
+level: medium

@@ -1,0 +1,118 @@
+_time,EventCode,Computer,User,Image,SourceIp,DestinationIp,DestinationPort,DestinationHostname,Protocol,QueryName
+2026-12-11T09:50:26.000+07:00,22,win10-target,NT AUTHORITY\SYSTEM,C:\Windows\System32\svchost.exe,,,,,,oneclient.sfx.ms
+2026-12-11T09:49:21.000+07:00,22,win10-target,WIN10-TARGET\ikaris88,C:\Program Files (x86)\Microsoft\Copilot\Application\copilotapp.exe,,,,,,wpad
+2026-12-11T09:49:13.000+07:00,3,win10-target,WIN10-TARGET\ikaris88,C:\Users\ikaris88\AppData\Local\Microsoft\OneDrive\OneDrive.exe,10.0.3.15,23.213.43.223,443,a23-213-43-223.deploy.static.akamaitechnologies.com,tcp,
+2026-12-11T09:49:04.000+07:00,3,win10-target,WIN10-TARGET\ikaris88,C:\Users\ikaris88\AppData\Local\Microsoft\OneDrive\OneDrive.exe,10.0.3.15,20.190.148.165,443,-,tcp,
+2026-12-11T09:49:04.000+07:00,3,win10-target,WIN10-TARGET\ikaris88,C:\Users\ikaris88\AppData\Local\Microsoft\OneDrive\OneDrive.exe,10.0.3.15,20.190.148.165,443,-,tcp,
+2026-12-11T09:48:50.000+07:00,22,win10-target,WIN10-TARGET\ikaris88,C:\Windows\SystemApps\Microsoft.Windows.Search_cw5n1h2txyewy\SearchApp.exe,,,,,,z.clarity.ms
+2026-12-11T09:48:41.000+07:00,22,win10-target,WIN10-TARGET\ikaris88,C:\Windows\SystemApps\Microsoft.Windows.Search_cw5n1h2txyewy\SearchApp.exe,,,,,,v.clarity.ms
+2026-12-11T09:48:40.000+07:00,22,win10-target,WIN10-TARGET\ikaris88,C:\Windows\SystemApps\Microsoft.Windows.Search_cw5n1h2txyewy\SearchApp.exe,,,,,,www.clarity.ms
+2026-12-11T09:48:40.000+07:00,22,win10-target,WIN10-TARGET\ikaris88,C:\Windows\SystemApps\Microsoft.Windows.Search_cw5n1h2txyewy\SearchApp.exe,,,,,,scripts.clarity.ms
+2026-12-11T09:48:19.000+07:00,22,win10-target,WIN10-TARGET\ikaris88,C:\Windows\System32\svchost.exe,,,,,,cdn.onenote.net
+2026-12-11T09:48:10.000+07:00,22,win10-target,NT AUTHORITY\SYSTEM,C:\Windows\System32\spoolsv.exe,,,,,,WIN10-TARGET
+2026-12-11T09:48:10.000+07:00,22,win10-target,NT AUTHORITY\SYSTEM,C:\Windows\System32\spoolsv.exe,,,,,,WIN10-TARGET
+2026-12-11T09:48:09.000+07:00,22,win10-target,NT AUTHORITY\SYSTEM,C:\Windows\System32\spoolsv.exe,,,,,,WIN10-TARGET
+2026-12-11T09:47:45.000+07:00,22,win10-target,NT AUTHORITY\LOCAL SERVICE,C:\Windows\System32\svchost.exe,,,,,,wpad
+2026-12-11T09:54:07.000+07:00,3,win10-target,WIN10-TARGET\Administrator,C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe,192.168.56.101,192.168.56.102,8000,-,tcp,
+2026-12-11T09:54:02.000+07:00,3,win10-target,WIN10-TARGET\Administrator,C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe,192.168.56.101,192.168.56.102,8000,-,tcp,
+2026-12-11T09:53:58.000+07:00,3,win10-target,WIN10-TARGET\Administrator,C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe,192.168.56.101,192.168.56.102,8000,-,tcp,
+2026-12-11T09:53:54.000+07:00,3,win10-target,WIN10-TARGET\Administrator,C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe,192.168.56.101,192.168.56.102,8000,-,tcp,
+2026-12-11T09:53:50.000+07:00,3,win10-target,WIN10-TARGET\Administrator,C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe,192.168.56.101,192.168.56.102,8000,-,tcp,
+2026-12-11T09:53:46.000+07:00,3,win10-target,WIN10-TARGET\Administrator,C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe,192.168.56.101,192.168.56.102,8000,-,tcp,
+2026-12-11T09:53:42.000+07:00,3,win10-target,WIN10-TARGET\Administrator,C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe,192.168.56.101,192.168.56.102,8000,-,tcp,
+2026-12-11T09:53:38.000+07:00,3,win10-target,WIN10-TARGET\Administrator,C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe,192.168.56.101,192.168.56.102,8000,-,tcp,
+2026-12-11T09:53:34.000+07:00,3,win10-target,WIN10-TARGET\Administrator,C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe,192.168.56.101,192.168.56.102,8000,-,tcp,
+2026-12-11T09:53:30.000+07:00,3,win10-target,WIN10-TARGET\Administrator,C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe,192.168.56.101,192.168.56.102,8000,-,tcp,
+2026-12-11T09:53:26.000+07:00,3,win10-target,WIN10-TARGET\Administrator,C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe,192.168.56.101,192.168.56.102,8000,-,tcp,
+2026-12-11T09:53:22.000+07:00,3,win10-target,WIN10-TARGET\Administrator,C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe,192.168.56.101,192.168.56.102,8000,-,tcp,
+2026-12-11T09:53:18.000+07:00,3,win10-target,WIN10-TARGET\Administrator,C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe,192.168.56.101,192.168.56.102,8000,-,tcp,
+2026-12-11T09:53:14.000+07:00,3,win10-target,WIN10-TARGET\Administrator,C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe,192.168.56.101,192.168.56.102,8000,-,tcp,
+2026-12-11T09:53:10.000+07:00,3,win10-target,WIN10-TARGET\Administrator,C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe,192.168.56.101,192.168.56.102,8000,-,tcp,
+2026-12-11T09:52:32.000+07:00,22,win10-target,NT AUTHORITY\SYSTEM,C:\Program Files\Windows Defender\MsMpEng.exe,,,,,,z.clarity.ms
+2026-12-11T09:52:32.000+07:00,22,win10-target,NT AUTHORITY\SYSTEM,C:\Program Files\Windows Defender\MsMpEng.exe,,,,,,www.clarity.ms
+2026-12-11T09:52:32.000+07:00,22,win10-target,NT AUTHORITY\SYSTEM,C:\Program Files\Windows Defender\MsMpEng.exe,,,,,,v.clarity.ms
+2026-12-11T09:52:32.000+07:00,22,win10-target,NT AUTHORITY\SYSTEM,C:\Program Files\Windows Defender\MsMpEng.exe,,,,,,cdn.onenote.net
+2026-12-11T09:52:32.000+07:00,22,win10-target,NT AUTHORITY\SYSTEM,C:\Program Files\Windows Defender\MsMpEng.exe,,,,,,scripts.clarity.ms
+2026-12-11T09:52:32.000+07:00,22,win10-target,NT AUTHORITY\SYSTEM,C:\Program Files\Windows Defender\MsMpEng.exe,,,,,,oneclient.sfx.ms
+2026-12-11T09:51:23.000+07:00,3,win10-target,WIN10-TARGET\Administrator,C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe,192.168.56.101,192.168.56.102,8000,-,tcp,
+2026-12-11T09:51:06.000+07:00,22,win10-target,NT AUTHORITY\NETWORK SERVICE,C:\Windows\System32\wbem\WmiPrvSE.exe,,,,,,WIN10-TARGET
+2026-12-11T09:50:49.000+07:00,22,win10-target,NT AUTHORITY\SYSTEM,C:\Windows\System32\CompatTelRunner.exe,,,,,,win10-target
+2026-12-11T05:12:08.000+07:00,22,win10-target,WIN10-TARGET\ikaris88,C:\Windows\System32\BackgroundTransferHost.exe,,,,,,res.public.onecdn.static.microsoft
+2026-12-11T05:11:02.000+07:00,3,win10-target,WIN10-TARGET\Administrator,C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe,192.168.56.101,192.168.56.102,9997,-,tcp,
+2026-12-11T05:10:07.000+07:00,22,win10-target,NT AUTHORITY\LOCAL SERVICE,C:\Windows\System32\svchost.exe,,,,,,wpad
+2026-12-11T05:07:35.000+07:00,22,win10-target,WIN10-TARGET\ikaris88,C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe,,,,,,codeload.github.com
+2026-12-11T05:07:34.000+07:00,3,win10-target,WIN10-TARGET\ikaris88,C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe,10.0.3.15,20.205.243.165,443,-,tcp,
+2026-12-11T05:07:34.000+07:00,3,win10-target,WIN10-TARGET\ikaris88,C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe,10.0.3.15,20.205.243.166,443,-,tcp,
+2026-12-11T05:07:34.000+07:00,3,win10-target,WIN10-TARGET\ikaris88,C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe,10.0.3.15,185.199.109.133,443,cdn-185-199-109-133.github.com,tcp,
+2026-12-11T05:07:34.000+07:00,22,win10-target,WIN10-TARGET\ikaris88,C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe,,,,,,github.com
+2026-12-11T05:07:34.000+07:00,22,win10-target,WIN10-TARGET\ikaris88,C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe,,,,,,raw.githubusercontent.com
+2026-12-11T05:07:32.000+07:00,3,win10-target,WIN10-TARGET\ikaris88,C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe,10.0.3.15,150.171.110.97,443,-,tcp,
+2026-12-11T05:07:32.000+07:00,3,win10-target,WIN10-TARGET\ikaris88,C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe,10.0.3.15,104.83.198.44,443,a104-83-198-44.deploy.static.akamaitechnologies.com,tcp,
+2026-12-11T05:07:32.000+07:00,3,win10-target,WIN10-TARGET\ikaris88,C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe,10.0.3.15,150.171.110.97,443,-,tcp,
+2026-12-11T05:07:32.000+07:00,3,win10-target,WIN10-TARGET\ikaris88,C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe,10.0.3.15,104.83.198.44,443,a104-83-198-44.deploy.static.akamaitechnologies.com,tcp,
+2026-12-11T05:07:31.000+07:00,22,win10-target,WIN10-TARGET\ikaris88,C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe,,,,,,www.powershellgallery.com
+2026-12-11T05:07:19.000+07:00,3,win10-target,WIN10-TARGET\ikaris88,C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe,10.0.3.15,150.171.110.97,443,-,tcp,
+2026-12-11T05:07:19.000+07:00,22,win10-target,WIN10-TARGET\ikaris88,C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe,,,,,,cdn.oneget.org
+2026-12-11T05:07:18.000+07:00,3,win10-target,WIN10-TARGET\ikaris88,C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe,10.0.3.15,104.83.198.44,443,a104-83-198-44.deploy.static.akamaitechnologies.com,tcp,
+2026-12-11T05:05:14.000+07:00,22,win10-target,WIN10-TARGET\ikaris88,C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe,,,,,,codeload.github.com
+2026-12-11T05:05:14.000+07:00,3,win10-target,WIN10-TARGET\ikaris88,C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe,10.0.3.15,20.6.7.16,443,-,tcp,
+2026-12-11T05:05:13.000+07:00,22,win10-target,WIN10-TARGET\ikaris88,C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe,,,,,,github.com
+2026-12-11T05:05:13.000+07:00,3,win10-target,WIN10-TARGET\ikaris88,C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe,10.0.3.15,57.155.223.240,443,-,tcp,
+2026-12-11T05:05:12.000+07:00,3,win10-target,WIN10-TARGET\ikaris88,C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe,10.0.3.15,185.199.109.133,443,cdn-185-199-109-133.github.com,tcp,
+2026-12-11T05:05:12.000+07:00,22,win10-target,WIN10-TARGET\ikaris88,C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe,,,,,,raw.githubusercontent.com
+2026-12-11T05:05:10.000+07:00,22,win10-target,WIN10-TARGET\ikaris88,C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe,,,,,,cdn.powershellgallery.com
+2026-12-11T05:05:09.000+07:00,3,win10-target,WIN10-TARGET\ikaris88,C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe,10.0.3.15,23.203.165.104,443,a23-203-165-104.deploy.static.akamaitechnologies.com,tcp,
+2026-12-11T05:05:08.000+07:00,3,win10-target,WIN10-TARGET\ikaris88,C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe,10.0.3.15,150.171.110.97,443,-,tcp,
+2026-12-11T05:05:07.000+07:00,3,win10-target,WIN10-TARGET\ikaris88,C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe,10.0.3.15,150.171.110.97,443,-,tcp,
+2026-12-11T05:05:04.000+07:00,3,win10-target,WIN10-TARGET\ikaris88,C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe,10.0.3.15,150.171.110.97,443,-,tcp,
+2026-12-11T05:05:03.000+07:00,3,win10-target,WIN10-TARGET\ikaris88,C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe,10.0.3.15,150.171.110.97,443,-,tcp,
+2026-12-11T05:04:59.000+07:00,3,win10-target,WIN10-TARGET\ikaris88,C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe,10.0.3.15,150.171.110.97,443,-,tcp,
+2026-12-11T05:04:58.000+07:00,3,win10-target,WIN10-TARGET\ikaris88,C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe,10.0.3.15,150.171.110.97,443,-,tcp,
+2026-12-11T05:04:58.000+07:00,3,win10-target,WIN10-TARGET\ikaris88,C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe,10.0.3.15,104.83.198.44,443,a104-83-198-44.deploy.static.akamaitechnologies.com,tcp,
+2026-12-11T05:04:57.000+07:00,3,win10-target,WIN10-TARGET\ikaris88,C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe,10.0.3.15,150.171.110.97,443,-,tcp,
+2026-12-11T05:04:57.000+07:00,3,win10-target,WIN10-TARGET\ikaris88,C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe,10.0.3.15,104.83.198.44,443,a104-83-198-44.deploy.static.akamaitechnologies.com,tcp,
+2026-12-11T05:04:55.000+07:00,3,win10-target,WIN10-TARGET\ikaris88,C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe,10.0.3.15,150.171.110.97,443,-,tcp,
+2026-12-11T05:04:54.000+07:00,3,win10-target,WIN10-TARGET\ikaris88,C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe,10.0.3.15,150.171.110.97,443,-,tcp,
+2026-12-11T05:04:53.000+07:00,3,win10-target,WIN10-TARGET\ikaris88,C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe,10.0.3.15,150.171.110.97,443,-,tcp,
+2026-12-11T05:04:51.000+07:00,3,win10-target,WIN10-TARGET\ikaris88,C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe,10.0.3.15,150.171.110.97,443,-,tcp,
+2026-12-11T05:04:49.000+07:00,3,win10-target,WIN10-TARGET\ikaris88,C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe,10.0.3.15,150.171.110.97,443,-,tcp,
+2026-12-11T05:04:49.000+07:00,3,win10-target,WIN10-TARGET\ikaris88,C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe,10.0.3.15,104.83.198.44,443,a104-83-198-44.deploy.static.akamaitechnologies.com,tcp,
+2026-12-11T05:04:48.000+07:00,3,win10-target,WIN10-TARGET\ikaris88,C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe,10.0.3.15,150.171.110.97,443,-,tcp,
+2026-12-11T05:04:48.000+07:00,3,win10-target,WIN10-TARGET\ikaris88,C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe,10.0.3.15,104.83.198.44,443,a104-83-198-44.deploy.static.akamaitechnologies.com,tcp,
+2026-12-11T05:04:48.000+07:00,3,win10-target,WIN10-TARGET\ikaris88,C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe,10.0.3.15,150.171.110.97,443,-,tcp,
+2026-12-11T05:04:48.000+07:00,3,win10-target,WIN10-TARGET\ikaris88,C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe,10.0.3.15,104.83.198.44,443,a104-83-198-44.deploy.static.akamaitechnologies.com,tcp,
+2026-12-11T05:04:47.000+07:00,3,win10-target,WIN10-TARGET\ikaris88,C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe,10.0.3.15,150.171.110.97,443,-,tcp,
+2026-12-11T05:04:47.000+07:00,3,win10-target,WIN10-TARGET\ikaris88,C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe,10.0.3.15,104.83.198.44,443,a104-83-198-44.deploy.static.akamaitechnologies.com,tcp,
+2026-12-11T05:04:47.000+07:00,22,win10-target,WIN10-TARGET\ikaris88,C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe,,,,,,www.powershellgallery.com
+2026-12-11T05:04:47.000+07:00,3,win10-target,WIN10-TARGET\ikaris88,C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe,10.0.3.15,150.171.110.97,443,-,tcp,
+2026-12-11T05:04:47.000+07:00,3,win10-target,WIN10-TARGET\ikaris88,C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe,10.0.3.15,104.83.198.44,443,a104-83-198-44.deploy.static.akamaitechnologies.com,tcp,
+2026-12-11T05:04:27.000+07:00,22,win10-target,WIN10-TARGET\ikaris88,C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe,,,,,,cdn.oneget.org
+2026-12-11T05:04:26.000+07:00,3,win10-target,WIN10-TARGET\ikaris88,C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe,10.0.3.15,150.171.110.97,443,-,tcp,
+2026-12-11T05:04:26.000+07:00,3,win10-target,WIN10-TARGET\ikaris88,C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe,10.0.3.15,104.83.198.44,443,a104-83-198-44.deploy.static.akamaitechnologies.com,tcp,
+2026-12-11T05:02:52.000+07:00,3,win10-target,NT AUTHORITY\SYSTEM,C:\Windows\System32\msiexec.exe,10.0.3.15,172.66.2.5,80,-,tcp,
+2026-12-11T05:02:39.000+07:00,3,win10-target,WIN10-TARGET\ikaris88,C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe,10.0.3.15,54.192.164.94,443,server-54-192-164-94.cgk61.r.cloudfront.net,tcp,
+2026-12-11T05:02:39.000+07:00,22,win10-target,WIN10-TARGET\ikaris88,C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe,,,,,,download.splunk.com
+2026-12-11T05:25:15.000+07:00,22,win10-target,NT AUTHORITY\SYSTEM,C:\Program Files\Windows Defender\MsMpEng.exe,,,,,,download.splunk.com
+2026-12-11T05:25:14.000+07:00,22,win10-target,NT AUTHORITY\SYSTEM,C:\Program Files\Windows Defender\MsMpEng.exe,,,,,,codeload.github.com
+2026-12-11T05:25:14.000+07:00,22,win10-target,NT AUTHORITY\SYSTEM,C:\Program Files\Windows Defender\MsMpEng.exe,,,,,,cdn.powershellgallery.com
+2026-12-11T05:25:14.000+07:00,22,win10-target,NT AUTHORITY\SYSTEM,C:\Program Files\Windows Defender\MsMpEng.exe,,,,,,cdn.oneget.org
+2026-12-11T05:25:14.000+07:00,22,win10-target,NT AUTHORITY\SYSTEM,C:\Program Files\Windows Defender\MsMpEng.exe,,,,,,raw.githubusercontent.com
+2026-12-11T05:25:14.000+07:00,22,win10-target,NT AUTHORITY\SYSTEM,C:\Program Files\Windows Defender\MsMpEng.exe,,,,,,raw.githubusercontent.com
+2026-12-11T05:25:14.000+07:00,22,win10-target,NT AUTHORITY\SYSTEM,C:\Program Files\Windows Defender\MsMpEng.exe,,,,,,www.clarity.ms
+2026-12-11T05:25:14.000+07:00,22,win10-target,NT AUTHORITY\SYSTEM,C:\Program Files\Windows Defender\MsMpEng.exe,,,,,,www.powershellgallery.com
+2026-12-11T05:25:14.000+07:00,22,win10-target,NT AUTHORITY\SYSTEM,C:\Program Files\Windows Defender\MsMpEng.exe,,,,,,m365.cloud.microsoft
+2026-12-11T05:25:14.000+07:00,22,win10-target,NT AUTHORITY\SYSTEM,C:\Program Files\Windows Defender\MsMpEng.exe,,,,,,res.public.onecdn.static.microsoft
+2026-12-11T05:25:14.000+07:00,22,win10-target,NT AUTHORITY\SYSTEM,C:\Program Files\Windows Defender\MsMpEng.exe,,,,,,v.clarity.ms
+2026-12-11T05:25:14.000+07:00,22,win10-target,NT AUTHORITY\SYSTEM,C:\Program Files\Windows Defender\MsMpEng.exe,,,,,,cdn.onenote.net
+2026-12-11T05:25:14.000+07:00,22,win10-target,NT AUTHORITY\SYSTEM,C:\Program Files\Windows Defender\MsMpEng.exe,,,,,,github.com
+2026-12-11T05:25:14.000+07:00,22,win10-target,NT AUTHORITY\SYSTEM,C:\Program Files\Windows Defender\MsMpEng.exe,,,,,,download.sysinternals.com
+2026-12-11T05:25:14.000+07:00,22,win10-target,NT AUTHORITY\SYSTEM,C:\Program Files\Windows Defender\MsMpEng.exe,,,,,,da.xboxservices.com
+2026-12-11T05:25:14.000+07:00,22,win10-target,NT AUTHORITY\SYSTEM,C:\Program Files\Windows Defender\MsMpEng.exe,,,,,,www.office.com
+2026-12-11T05:25:14.000+07:00,22,win10-target,NT AUTHORITY\SYSTEM,C:\Program Files\Windows Defender\MsMpEng.exe,,,,,,scripts.clarity.ms
+2026-12-11T05:24:43.000+07:00,22,win10-target,WIN10-TARGET\ikaris88,C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe,,,,,,raw.githubusercontent.com
+2026-12-11T05:24:42.000+07:00,3,win10-target,WIN10-TARGET\ikaris88,C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe,10.0.3.15,185.199.109.133,443,cdn-185-199-109-133.github.com,tcp,
+2026-12-11T05:24:10.000+07:00,22,win10-target,WIN10-TARGET\ikaris88,C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe,,,,,,_ldap._tcp.dc._msdcs.WIN10-TARGET
+2026-12-11T05:22:20.000+07:00,3,win10-target,WIN10-TARGET\Administrator,C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe,10.0.3.15,150.171.110.97,443,-,tcp,
+2026-12-11T05:22:19.000+07:00,22,win10-target,WIN10-TARGET\Administrator,C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe,,,,,,download.sysinternals.com
+2026-12-11T05:21:41.000+07:00,22,win10-target,WIN10-TARGET\Administrator,C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe,,,,,,raw.githubusercontent.com
+2026-12-11T05:21:40.000+07:00,3,win10-target,WIN10-TARGET\Administrator,C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe,10.0.3.15,185.199.109.133,443,cdn-185-199-109-133.github.com,tcp,

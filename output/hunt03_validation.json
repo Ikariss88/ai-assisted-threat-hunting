@@ -1,0 +1,103 @@
+{
+  "hunt": "Hunt-03-LOLBin-AI",
+  "dataset_rows": 2480,
+  "data_source": "splunk_live",
+  "model": "gemini-3.5-flash",
+  "lolbin_counts": {
+    "powershell.exe": 56,
+    "cmd.exe": 129,
+    "rundll32.exe": 5,
+    "mavinject.exe": 1,
+    "reg.exe": 6,
+    "msiexec.exe": 4,
+    "whoami.exe": 28,
+    "ipconfig.exe": 1,
+    "systeminfo.exe": 2
+  },
+  "validation_metrics": {
+    "total_claims": 7,
+    "confirmed": 6,
+    "hallucinated": 1,
+    "ai_precision_pct": 85.7,
+    "gemini_calls": 2,
+    "latencies_sec": [
+      20.446,
+      17.804
+    ],
+    "avg_latency_sec": 19.125
+  },
+  "stix_object_count": 24,
+  "sigma_rule_count": 10,
+  "validation_table": [
+    {
+      "claim": "PowerShell MsXml2.ServerXmlHttp IEX download cradle",
+      "checked_indicators": "process:powershell.exe=240; user:WIN10-TARGET\\ikaris88=169; command:MsXml2.ServerXmlHttp=2",
+      "status": "CONFIRMED",
+      "verified": true,
+      "actual_count": 2,
+      "ai_confidence": "HIGH",
+      "attack_technique": "T1059.001",
+      "human_verdict": "TRUE_POSITIVE"
+    },
+    {
+      "claim": "PowerShell Base64 EncodedCommand execution",
+      "checked_indicators": "process:powershell.exe=240; user:WIN10-TARGET\\ikaris88=169; command:-EncodedCommand=12",
+      "status": "CONFIRMED",
+      "verified": true,
+      "actual_count": 12,
+      "ai_confidence": "HIGH",
+      "attack_technique": "T1059.001",
+      "human_verdict": "TRUE_POSITIVE"
+    },
+    {
+      "claim": "mavinject.exe DLL injection into notepad.exe",
+      "checked_indicators": "process:mavinject.exe=1; user:WIN10-TARGET\\ikaris88=169; command:/INJECTRUNNING=2",
+      "status": "CONFIRMED",
+      "verified": true,
+      "actual_count": 1,
+      "ai_confidence": "HIGH",
+      "attack_technique": "T1055.001",
+      "human_verdict": "TRUE_POSITIVE"
+    },
+    {
+      "claim": "rundll32.exe comsvcs.dll MiniDump targeting LSASS",
+      "checked_indicators": "process:rundll32.exe=15; user:WIN10-TARGET\\ikaris88=169; command:comsvcs.dll=2",
+      "status": "CONFIRMED",
+      "verified": true,
+      "actual_count": 2,
+      "ai_confidence": "HIGH",
+      "attack_technique": "T1003.001",
+      "human_verdict": "TRUE_POSITIVE"
+    },
+    {
+      "claim": "Rapid system discovery commands (systeminfo / ipconfig / whoami)",
+      "checked_indicators": "process:systeminfo.exe=2; user:WIN10-TARGET\\ikaris88=169; command:systeminfo=4",
+      "status": "CONFIRMED",
+      "verified": true,
+      "actual_count": 2,
+      "ai_confidence": "MEDIUM",
+      "attack_technique": "T1082",
+      "human_verdict": "TRUE_POSITIVE"
+    },
+    {
+      "claim": "reg.exe Run key persistence for Atomic Red Team",
+      "checked_indicators": "process:reg.exe=7; user:WIN10-TARGET\\ikaris88=169; registry_key:CurrentVersion\\Run\\Atomic Red Team=1",
+      "status": "CONFIRMED",
+      "verified": true,
+      "actual_count": 1,
+      "ai_confidence": "HIGH",
+      "attack_technique": "T1547.001",
+      "human_verdict": "TRUE_POSITIVE"
+    },
+    {
+      "claim": "Synthetic hallucination test: certutil.exe downloading evil-dropper.exe",
+      "checked_indicators": "process:certutil.exe=4; command:evil-dropper.exe=0",
+      "status": "HALLUCINATED / NOT_FOUND",
+      "verified": false,
+      "actual_count": 0,
+      "ai_confidence": "LOW",
+      "attack_technique": "T1105",
+      "human_verdict": "REJECTED_HALLUCINATION"
+    }
+  ]
+}

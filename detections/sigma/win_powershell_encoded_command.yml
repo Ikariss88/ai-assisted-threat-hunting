@@ -1,0 +1,23 @@
+title: Suspicious PowerShell Encoded Command Execution
+id: 6c3a4f78-1b2e-4c9a-9f11-8a7c3d5e1001
+status: test
+description: Detects powershell.exe launched with Base64 -EncodedCommand flags to evade command-line inspection.
+author: Zulfikar (SOC AI Threat Hunting Team)
+date: 2026-12-11
+references:
+  - https://attack.mitre.org/techniques/T1059/001/
+tags:
+  - attack.execution
+  - attack.t1059.001
+logsource:
+  category: process_creation
+  product: windows
+detection:
+  selection_img:
+    Image|endswith: '\powershell.exe'
+  selection_flags:
+    CommandLine|contains: ' -EncodedCommand '
+  condition: selection_img and selection_flags
+falsepositives:
+  - Signed enterprise management scripts passing Base64 payloads
+level: high

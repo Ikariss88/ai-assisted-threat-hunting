@@ -1,0 +1,559 @@
+{
+    "type": "bundle",
+    "id": "bundle--d7ed5de5-4f72-437c-b7c4-64fd0782984a",
+    "objects": [
+        {
+            "type": "identity",
+            "spec_version": "2.1",
+            "id": "identity--5a96db46-4375-436a-b387-e4b5a43a3b63",
+            "created": "2026-12-11T10:06:19.482272Z",
+            "modified": "2026-12-11T10:06:19.482272Z",
+            "name": "SOC AI Threat Hunting Team",
+            "description": "Human-supervised Gemini AI threat hunting pipeline backed by Sysmon and Splunk.",
+            "identity_class": "organization"
+        },
+        {
+            "type": "report",
+            "spec_version": "2.1",
+            "id": "report--60b8f245-2f18-4d5e-bedd-e571af95a07b",
+            "created_by_ref": "identity--5a96db46-4375-436a-b387-e4b5a43a3b63",
+            "created": "2026-12-11T10:06:19.525752Z",
+            "modified": "2026-12-11T10:06:19.525752Z",
+            "name": "SOC AI-Assisted Threat Hunt Intelligence Bundle",
+            "description": "Validated STIX 2.1 intelligence package covering 10 confirmed indicators across 8 MITRE ATT&CK techniques.",
+            "report_types": [
+                "threat-report",
+                "indicator"
+            ],
+            "published": "2026-12-11T10:06:19.483273Z",
+            "object_refs": [
+                "indicator--58bd619b-2c3c-4521-bade-3e891124db97",
+                "indicator--dce52c11-2a6a-4615-9181-b5d19300da7a",
+                "indicator--46a6977b-ab69-4b58-b96f-458409cad172",
+                "indicator--fe04ec3e-97a6-4347-a7db-330b4e544949",
+                "indicator--7bc5e070-2bdd-4e2d-8ea3-98641f4e1be5",
+                "indicator--2c5a5292-786e-446d-9753-1d01d3b16d90",
+                "indicator--656d79f5-adc2-41eb-b0b2-e5c3d29221ad",
+                "indicator--ccec5361-5b6d-43c3-a655-3d9c59041b97",
+                "indicator--16e0a6e4-1c94-4654-8fa3-11f50c44125a",
+                "indicator--a474fe98-6b9c-4d6c-a0a2-e982b6896db8",
+                "attack-pattern--34512073-e3a7-43ba-b554-d5998738a397",
+                "attack-pattern--3daed29b-d442-46d9-a152-ea09064d4c37",
+                "attack-pattern--e2c5a0a5-2f62-43ab-819e-a758ac2a9039",
+                "attack-pattern--61f61db6-0026-48ab-b274-3b61a26ea8ce",
+                "attack-pattern--2f751dcb-7e42-4323-876c-18fb8e43186a",
+                "attack-pattern--58b28107-f41c-4bd5-a0ed-62054f23c54b",
+                "attack-pattern--42f37d33-2efc-4194-8c0b-d05874726563",
+                "attack-pattern--d38f66b5-f133-45be-8b8f-3deef660d8b8",
+                "relationship--7de0a0cd-a3c7-43ab-a12f-586fdcac4039",
+                "relationship--b19a05cc-e9d2-48fe-8493-2e171bf768a2",
+                "relationship--e9aa3626-65aa-44d5-91f8-8b222e1489d5",
+                "relationship--801b492d-1dd6-4246-bad8-635e93689dd6",
+                "relationship--ffb20cd4-b801-4d3e-af1e-1331b0330d9e",
+                "relationship--0f6961d9-05d8-4b59-b8ca-2ee2502fe6fa",
+                "relationship--4c9b089f-5465-48fe-8401-087554da2e0a",
+                "relationship--b1d92fe6-b5ab-44a6-ab97-3d0dd3635415",
+                "relationship--0e018ac5-4821-43ac-9a38-2aa7e3e2654f",
+                "relationship--22c9884f-2823-4852-b44f-d6ae82b39714"
+            ]
+        },
+        {
+            "type": "indicator",
+            "spec_version": "2.1",
+            "id": "indicator--58bd619b-2c3c-4521-bade-3e891124db97",
+            "created_by_ref": "identity--5a96db46-4375-436a-b387-e4b5a43a3b63",
+            "created": "2026-12-11T10:06:19.483273Z",
+            "modified": "2026-12-11T10:06:19.483273Z",
+            "name": "Hunt Finding (T1059.001): powershell.exe executed MsXml2.ServerXmlHttp with IEX download c",
+            "description": "powershell.exe executed MsXml2.ServerXmlHttp with IEX download cradle under WIN10-TARGET\\ikaris88 (2 raw events)",
+            "pattern": "[process:name = 'powershell.exe' AND process:command_line LIKE '%MsXml2%' AND process:command_line LIKE '%IEX%']",
+            "pattern_type": "stix",
+            "pattern_version": "2.1",
+            "valid_from": "2026-12-11T10:06:19.483273Z",
+            "labels": [
+                "malicious-activity",
+                "ai-validated-hunt"
+            ],
+            "external_references": [
+                {
+                    "source_name": "mitre-attack",
+                    "url": "https://attack.mitre.org/techniques/T1059/001/",
+                    "external_id": "T1059.001"
+                }
+            ]
+        },
+        {
+            "type": "indicator",
+            "spec_version": "2.1",
+            "id": "indicator--dce52c11-2a6a-4615-9181-b5d19300da7a",
+            "created_by_ref": "identity--5a96db46-4375-436a-b387-e4b5a43a3b63",
+            "created": "2026-12-11T10:06:19.498667Z",
+            "modified": "2026-12-11T10:06:19.498667Z",
+            "name": "Hunt Finding (T1059.001): powershell.exe executed UTF-16LE -EncodedCommand payloads contai",
+            "description": "powershell.exe executed UTF-16LE -EncodedCommand payloads containing C:\\AtomicRedTeam\\atomics\\T1059.001 and Write-Host \"=== T1055.001 === (3 decoded payloads, 12 raw events)",
+            "pattern": "[process:name = 'powershell.exe' AND process:command_line MATCHES '.*-EncodedCommand.*']",
+            "pattern_type": "stix",
+            "pattern_version": "2.1",
+            "valid_from": "2026-12-11T10:06:19.483273Z",
+            "labels": [
+                "malicious-activity",
+                "ai-validated-hunt"
+            ],
+            "external_references": [
+                {
+                    "source_name": "mitre-attack",
+                    "url": "https://attack.mitre.org/techniques/T1059/001/",
+                    "external_id": "T1059.001"
+                }
+            ]
+        },
+        {
+            "type": "indicator",
+            "spec_version": "2.1",
+            "id": "indicator--46a6977b-ab69-4b58-b96f-458409cad172",
+            "created_by_ref": "identity--5a96db46-4375-436a-b387-e4b5a43a3b63",
+            "created": "2026-12-11T10:06:19.501214Z",
+            "modified": "2026-12-11T10:06:19.501214Z",
+            "name": "Hunt Finding (T1055.001): mavinject.exe executed /INJECTRUNNING targeting notepad.exe unde",
+            "description": "mavinject.exe executed /INJECTRUNNING targeting notepad.exe under WIN10-TARGET\\ikaris88 (2 raw events)",
+            "pattern": "[process:name = 'mavinject.exe' AND process:command_line MATCHES '.*INJECTRUNNING.*']",
+            "pattern_type": "stix",
+            "pattern_version": "2.1",
+            "valid_from": "2026-12-11T10:06:19.483273Z",
+            "labels": [
+                "malicious-activity",
+                "ai-validated-hunt"
+            ],
+            "external_references": [
+                {
+                    "source_name": "mitre-attack",
+                    "url": "https://attack.mitre.org/techniques/T1055/001/",
+                    "external_id": "T1055.001"
+                }
+            ]
+        },
+        {
+            "type": "indicator",
+            "spec_version": "2.1",
+            "id": "indicator--fe04ec3e-97a6-4347-a7db-330b4e544949",
+            "created_by_ref": "identity--5a96db46-4375-436a-b387-e4b5a43a3b63",
+            "created": "2026-12-11T10:06:19.504616Z",
+            "modified": "2026-12-11T10:06:19.504616Z",
+            "name": "Hunt Finding (T1003.001): procdump.exe and ProcDump64.exe accessed lsass.exe with GrantedA",
+            "description": "procdump.exe and ProcDump64.exe accessed lsass.exe with GrantedAccess 0x1fffff under WIN10-TARGET\\ikaris88 (11 procdump.exe, 8 ProcDump64.exe, 7 0x1fffff events)",
+            "pattern": "[process:name = 'procdump.exe' OR process:name = 'ProcDump64.exe']",
+            "pattern_type": "stix",
+            "pattern_version": "2.1",
+            "valid_from": "2026-12-11T10:06:19.483273Z",
+            "labels": [
+                "malicious-activity",
+                "ai-validated-hunt"
+            ],
+            "external_references": [
+                {
+                    "source_name": "mitre-attack",
+                    "url": "https://attack.mitre.org/techniques/T1003/001/",
+                    "external_id": "T1003.001"
+                }
+            ]
+        },
+        {
+            "type": "indicator",
+            "spec_version": "2.1",
+            "id": "indicator--7bc5e070-2bdd-4e2d-8ea3-98641f4e1be5",
+            "created_by_ref": "identity--5a96db46-4375-436a-b387-e4b5a43a3b63",
+            "created": "2026-12-11T10:06:19.506691Z",
+            "modified": "2026-12-11T10:06:19.506691Z",
+            "name": "Hunt Finding (T1003.001): rundll32.exe invoked comsvcs.dll MiniDump against lsass.exe prod",
+            "description": "rundll32.exe invoked comsvcs.dll MiniDump against lsass.exe producing lsass-comsvcs.dmp with GrantedAccess 0x1410 and 0x1fffff (4 comsvcs.dll, 3 MiniDump, 4 lsass-comsvcs.dmp events)",
+            "pattern": "[process:name = 'rundll32.exe' AND process:command_line LIKE '%comsvcs.dll%MiniDump%']",
+            "pattern_type": "stix",
+            "pattern_version": "2.1",
+            "valid_from": "2026-12-11T10:06:19.483273Z",
+            "labels": [
+                "malicious-activity",
+                "ai-validated-hunt"
+            ],
+            "external_references": [
+                {
+                    "source_name": "mitre-attack",
+                    "url": "https://attack.mitre.org/techniques/T1003/001/",
+                    "external_id": "T1003.001"
+                }
+            ]
+        },
+        {
+            "type": "indicator",
+            "spec_version": "2.1",
+            "id": "indicator--2c5a5292-786e-446d-9753-1d01d3b16d90",
+            "created_by_ref": "identity--5a96db46-4375-436a-b387-e4b5a43a3b63",
+            "created": "2026-12-11T10:06:19.508749Z",
+            "modified": "2026-12-11T10:06:19.508749Z",
+            "name": "Hunt Finding (T1218.011): rundll32.exe executed C:\\windows\\System32\\comsvcs.dll MiniDump t",
+            "description": "rundll32.exe executed C:\\windows\\System32\\comsvcs.dll MiniDump to dump LSASS memory to lsass-comsvcs.dmp (3 T1218.011 raw events)",
+            "pattern": "[process:name = 'rundll32.exe' AND process:command_line LIKE '%lsass-comsvcs.dmp%']",
+            "pattern_type": "stix",
+            "pattern_version": "2.1",
+            "valid_from": "2026-12-11T10:06:19.483273Z",
+            "labels": [
+                "malicious-activity",
+                "ai-validated-hunt"
+            ],
+            "external_references": [
+                {
+                    "source_name": "mitre-attack",
+                    "url": "https://attack.mitre.org/techniques/T1218/011/",
+                    "external_id": "T1218.011"
+                }
+            ]
+        },
+        {
+            "type": "indicator",
+            "spec_version": "2.1",
+            "id": "indicator--656d79f5-adc2-41eb-b0b2-e5c3d29221ad",
+            "created_by_ref": "identity--5a96db46-4375-436a-b387-e4b5a43a3b63",
+            "created": "2026-12-11T10:06:19.510758Z",
+            "modified": "2026-12-11T10:06:19.510758Z",
+            "name": "Hunt Finding (T1082): Discovery burst executing whoami.exe (28 events), systeminfo.exe",
+            "description": "Discovery burst executing whoami.exe (28 events), systeminfo.exe (2 events), and ipconfig.exe (1 event) under WIN10-TARGET\\ikaris88",
+            "pattern": "[process:name IN ('whoami.exe', 'systeminfo.exe', 'ipconfig.exe')]",
+            "pattern_type": "stix",
+            "pattern_version": "2.1",
+            "valid_from": "2026-12-11T10:06:19.483273Z",
+            "labels": [
+                "malicious-activity",
+                "ai-validated-hunt"
+            ],
+            "external_references": [
+                {
+                    "source_name": "mitre-attack",
+                    "url": "https://attack.mitre.org/techniques/T1082/",
+                    "external_id": "T1082"
+                }
+            ]
+        },
+        {
+            "type": "indicator",
+            "spec_version": "2.1",
+            "id": "indicator--ccec5361-5b6d-43c3-a655-3d9c59041b97",
+            "created_by_ref": "identity--5a96db46-4375-436a-b387-e4b5a43a3b63",
+            "created": "2026-12-11T10:06:19.513748Z",
+            "modified": "2026-12-11T10:06:19.513748Z",
+            "name": "Hunt Finding (T1016): ipconfig /all executed for network configuration discovery (5 ra",
+            "description": "ipconfig /all executed for network configuration discovery (5 raw events, 1 T1016 event)",
+            "pattern": "[process:name = 'ipconfig.exe' AND process:command_line LIKE '%ipconfig /all%']",
+            "pattern_type": "stix",
+            "pattern_version": "2.1",
+            "valid_from": "2026-12-11T10:06:19.483273Z",
+            "labels": [
+                "malicious-activity",
+                "ai-validated-hunt"
+            ],
+            "external_references": [
+                {
+                    "source_name": "mitre-attack",
+                    "url": "https://attack.mitre.org/techniques/T1016/",
+                    "external_id": "T1016"
+                }
+            ]
+        },
+        {
+            "type": "indicator",
+            "spec_version": "2.1",
+            "id": "indicator--16e0a6e4-1c94-4654-8fa3-11f50c44125a",
+            "created_by_ref": "identity--5a96db46-4375-436a-b387-e4b5a43a3b63",
+            "created": "2026-12-11T10:06:19.515751Z",
+            "modified": "2026-12-11T10:06:19.515751Z",
+            "name": "Hunt Finding (T1547.001): reg.exe executed REG ADD targeting HKCU\\SOFTWARE\\Microsoft\\Windo",
+            "description": "reg.exe executed REG ADD targeting HKCU\\SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Run with value Atomic Red Team (4 Run key, 6 Atomic Red Team, 2 REG ADD events)",
+            "pattern": "[windows-registry-key:key LIKE '%CurrentVersion\\\\Run%' AND process:command_line LIKE '%Atomic Red Team%']",
+            "pattern_type": "stix",
+            "pattern_version": "2.1",
+            "valid_from": "2026-12-11T10:06:19.483273Z",
+            "labels": [
+                "malicious-activity",
+                "ai-validated-hunt"
+            ],
+            "external_references": [
+                {
+                    "source_name": "mitre-attack",
+                    "url": "https://attack.mitre.org/techniques/T1547/001/",
+                    "external_id": "T1547.001"
+                }
+            ]
+        },
+        {
+            "type": "indicator",
+            "spec_version": "2.1",
+            "id": "indicator--a474fe98-6b9c-4d6c-a0a2-e982b6896db8",
+            "created_by_ref": "identity--5a96db46-4375-436a-b387-e4b5a43a3b63",
+            "created": "2026-12-11T10:06:19.52175Z",
+            "modified": "2026-12-11T10:06:19.52175Z",
+            "name": "Hunt Finding (T1071.001): powershell.exe maintained periodic HTTP beaconing to 192.168.56.",
+            "description": "powershell.exe maintained periodic HTTP beaconing to 192.168.56.102:8000 across 16 connections (14 active deltas, 4.071s mean, CV 0.0656)",
+            "pattern": "[ipv4-addr:value = '192.168.56.102' AND network-traffic:dst_port = 8000]",
+            "pattern_type": "stix",
+            "pattern_version": "2.1",
+            "valid_from": "2026-12-11T10:06:19.483273Z",
+            "labels": [
+                "malicious-activity",
+                "ai-validated-hunt"
+            ],
+            "external_references": [
+                {
+                    "source_name": "mitre-attack",
+                    "url": "https://attack.mitre.org/techniques/T1071/001/",
+                    "external_id": "T1071.001"
+                }
+            ]
+        },
+        {
+            "type": "attack-pattern",
+            "spec_version": "2.1",
+            "id": "attack-pattern--34512073-e3a7-43ba-b554-d5998738a397",
+            "created_by_ref": "identity--5a96db46-4375-436a-b387-e4b5a43a3b63",
+            "created": "2026-12-11T10:06:19.497295Z",
+            "modified": "2026-12-11T10:06:19.497295Z",
+            "name": "T1059.001 - Command and Scripting Interpreter: PowerShell",
+            "external_references": [
+                {
+                    "source_name": "mitre-attack",
+                    "url": "https://attack.mitre.org/techniques/T1059/001/",
+                    "external_id": "T1059.001"
+                }
+            ]
+        },
+        {
+            "type": "attack-pattern",
+            "spec_version": "2.1",
+            "id": "attack-pattern--3daed29b-d442-46d9-a152-ea09064d4c37",
+            "created_by_ref": "identity--5a96db46-4375-436a-b387-e4b5a43a3b63",
+            "created": "2026-12-11T10:06:19.503562Z",
+            "modified": "2026-12-11T10:06:19.503562Z",
+            "name": "T1055.001 - Process Injection: Dynamic-link Library Injection",
+            "external_references": [
+                {
+                    "source_name": "mitre-attack",
+                    "url": "https://attack.mitre.org/techniques/T1055/001/",
+                    "external_id": "T1055.001"
+                }
+            ]
+        },
+        {
+            "type": "attack-pattern",
+            "spec_version": "2.1",
+            "id": "attack-pattern--e2c5a0a5-2f62-43ab-819e-a758ac2a9039",
+            "created_by_ref": "identity--5a96db46-4375-436a-b387-e4b5a43a3b63",
+            "created": "2026-12-11T10:06:19.506691Z",
+            "modified": "2026-12-11T10:06:19.506691Z",
+            "name": "T1003.001 - OS Credential Dumping: LSASS Memory",
+            "external_references": [
+                {
+                    "source_name": "mitre-attack",
+                    "url": "https://attack.mitre.org/techniques/T1003/001/",
+                    "external_id": "T1003.001"
+                }
+            ]
+        },
+        {
+            "type": "attack-pattern",
+            "spec_version": "2.1",
+            "id": "attack-pattern--61f61db6-0026-48ab-b274-3b61a26ea8ce",
+            "created_by_ref": "identity--5a96db46-4375-436a-b387-e4b5a43a3b63",
+            "created": "2026-12-11T10:06:19.510758Z",
+            "modified": "2026-12-11T10:06:19.510758Z",
+            "name": "T1218.011 - System Binary Proxy Execution: Rundll32",
+            "external_references": [
+                {
+                    "source_name": "mitre-attack",
+                    "url": "https://attack.mitre.org/techniques/T1218/011/",
+                    "external_id": "T1218.011"
+                }
+            ]
+        },
+        {
+            "type": "attack-pattern",
+            "spec_version": "2.1",
+            "id": "attack-pattern--2f751dcb-7e42-4323-876c-18fb8e43186a",
+            "created_by_ref": "identity--5a96db46-4375-436a-b387-e4b5a43a3b63",
+            "created": "2026-12-11T10:06:19.513748Z",
+            "modified": "2026-12-11T10:06:19.513748Z",
+            "name": "T1082 - System Information Discovery",
+            "external_references": [
+                {
+                    "source_name": "mitre-attack",
+                    "url": "https://attack.mitre.org/techniques/T1082/",
+                    "external_id": "T1082"
+                }
+            ]
+        },
+        {
+            "type": "attack-pattern",
+            "spec_version": "2.1",
+            "id": "attack-pattern--58b28107-f41c-4bd5-a0ed-62054f23c54b",
+            "created_by_ref": "identity--5a96db46-4375-436a-b387-e4b5a43a3b63",
+            "created": "2026-12-11T10:06:19.515751Z",
+            "modified": "2026-12-11T10:06:19.515751Z",
+            "name": "T1016 - System Network Configuration Discovery",
+            "external_references": [
+                {
+                    "source_name": "mitre-attack",
+                    "url": "https://attack.mitre.org/techniques/T1016/",
+                    "external_id": "T1016"
+                }
+            ]
+        },
+        {
+            "type": "attack-pattern",
+            "spec_version": "2.1",
+            "id": "attack-pattern--42f37d33-2efc-4194-8c0b-d05874726563",
+            "created_by_ref": "identity--5a96db46-4375-436a-b387-e4b5a43a3b63",
+            "created": "2026-12-11T10:06:19.520749Z",
+            "modified": "2026-12-11T10:06:19.520749Z",
+            "name": "T1547.001 - Boot or Logon Autostart Execution: Registry Run Keys / Startup Folder",
+            "external_references": [
+                {
+                    "source_name": "mitre-attack",
+                    "url": "https://attack.mitre.org/techniques/T1547/001/",
+                    "external_id": "T1547.001"
+                }
+            ]
+        },
+        {
+            "type": "attack-pattern",
+            "spec_version": "2.1",
+            "id": "attack-pattern--d38f66b5-f133-45be-8b8f-3deef660d8b8",
+            "created_by_ref": "identity--5a96db46-4375-436a-b387-e4b5a43a3b63",
+            "created": "2026-12-11T10:06:19.52475Z",
+            "modified": "2026-12-11T10:06:19.52475Z",
+            "name": "T1071.001 - Application Layer Protocol: Web Protocols",
+            "external_references": [
+                {
+                    "source_name": "mitre-attack",
+                    "url": "https://attack.mitre.org/techniques/T1071/001/",
+                    "external_id": "T1071.001"
+                }
+            ]
+        },
+        {
+            "type": "relationship",
+            "spec_version": "2.1",
+            "id": "relationship--7de0a0cd-a3c7-43ab-a12f-586fdcac4039",
+            "created_by_ref": "identity--5a96db46-4375-436a-b387-e4b5a43a3b63",
+            "created": "2026-12-11T10:06:19.498667Z",
+            "modified": "2026-12-11T10:06:19.498667Z",
+            "relationship_type": "indicates",
+            "description": "Validated telemetry indicator maps to MITRE ATT&CK T1059.001.",
+            "source_ref": "indicator--58bd619b-2c3c-4521-bade-3e891124db97",
+            "target_ref": "attack-pattern--34512073-e3a7-43ba-b554-d5998738a397"
+        },
+        {
+            "type": "relationship",
+            "spec_version": "2.1",
+            "id": "relationship--b19a05cc-e9d2-48fe-8493-2e171bf768a2",
+            "created_by_ref": "identity--5a96db46-4375-436a-b387-e4b5a43a3b63",
+            "created": "2026-12-11T10:06:19.501214Z",
+            "modified": "2026-12-11T10:06:19.501214Z",
+            "relationship_type": "indicates",
+            "description": "Validated telemetry indicator maps to MITRE ATT&CK T1059.001.",
+            "source_ref": "indicator--dce52c11-2a6a-4615-9181-b5d19300da7a",
+            "target_ref": "attack-pattern--34512073-e3a7-43ba-b554-d5998738a397"
+        },
+        {
+            "type": "relationship",
+            "spec_version": "2.1",
+            "id": "relationship--e9aa3626-65aa-44d5-91f8-8b222e1489d5",
+            "created_by_ref": "identity--5a96db46-4375-436a-b387-e4b5a43a3b63",
+            "created": "2026-12-11T10:06:19.504616Z",
+            "modified": "2026-12-11T10:06:19.504616Z",
+            "relationship_type": "indicates",
+            "description": "Validated telemetry indicator maps to MITRE ATT&CK T1055.001.",
+            "source_ref": "indicator--46a6977b-ab69-4b58-b96f-458409cad172",
+            "target_ref": "attack-pattern--3daed29b-d442-46d9-a152-ea09064d4c37"
+        },
+        {
+            "type": "relationship",
+            "spec_version": "2.1",
+            "id": "relationship--801b492d-1dd6-4246-bad8-635e93689dd6",
+            "created_by_ref": "identity--5a96db46-4375-436a-b387-e4b5a43a3b63",
+            "created": "2026-12-11T10:06:19.506691Z",
+            "modified": "2026-12-11T10:06:19.506691Z",
+            "relationship_type": "indicates",
+            "description": "Validated telemetry indicator maps to MITRE ATT&CK T1003.001.",
+            "source_ref": "indicator--fe04ec3e-97a6-4347-a7db-330b4e544949",
+            "target_ref": "attack-pattern--e2c5a0a5-2f62-43ab-819e-a758ac2a9039"
+        },
+        {
+            "type": "relationship",
+            "spec_version": "2.1",
+            "id": "relationship--ffb20cd4-b801-4d3e-af1e-1331b0330d9e",
+            "created_by_ref": "identity--5a96db46-4375-436a-b387-e4b5a43a3b63",
+            "created": "2026-12-11T10:06:19.508749Z",
+            "modified": "2026-12-11T10:06:19.508749Z",
+            "relationship_type": "indicates",
+            "description": "Validated telemetry indicator maps to MITRE ATT&CK T1003.001.",
+            "source_ref": "indicator--7bc5e070-2bdd-4e2d-8ea3-98641f4e1be5",
+            "target_ref": "attack-pattern--e2c5a0a5-2f62-43ab-819e-a758ac2a9039"
+        },
+        {
+            "type": "relationship",
+            "spec_version": "2.1",
+            "id": "relationship--0f6961d9-05d8-4b59-b8ca-2ee2502fe6fa",
+            "created_by_ref": "identity--5a96db46-4375-436a-b387-e4b5a43a3b63",
+            "created": "2026-12-11T10:06:19.510758Z",
+            "modified": "2026-12-11T10:06:19.510758Z",
+            "relationship_type": "indicates",
+            "description": "Validated telemetry indicator maps to MITRE ATT&CK T1218.011.",
+            "source_ref": "indicator--2c5a5292-786e-446d-9753-1d01d3b16d90",
+            "target_ref": "attack-pattern--61f61db6-0026-48ab-b274-3b61a26ea8ce"
+        },
+        {
+            "type": "relationship",
+            "spec_version": "2.1",
+            "id": "relationship--4c9b089f-5465-48fe-8401-087554da2e0a",
+            "created_by_ref": "identity--5a96db46-4375-436a-b387-e4b5a43a3b63",
+            "created": "2026-12-11T10:06:19.513748Z",
+            "modified": "2026-12-11T10:06:19.513748Z",
+            "relationship_type": "indicates",
+            "description": "Validated telemetry indicator maps to MITRE ATT&CK T1082.",
+            "source_ref": "indicator--656d79f5-adc2-41eb-b0b2-e5c3d29221ad",
+            "target_ref": "attack-pattern--2f751dcb-7e42-4323-876c-18fb8e43186a"
+        },
+        {
+            "type": "relationship",
+            "spec_version": "2.1",
+            "id": "relationship--b1d92fe6-b5ab-44a6-ab97-3d0dd3635415",
+            "created_by_ref": "identity--5a96db46-4375-436a-b387-e4b5a43a3b63",
+            "created": "2026-12-11T10:06:19.515751Z",
+            "modified": "2026-12-11T10:06:19.515751Z",
+            "relationship_type": "indicates",
+            "description": "Validated telemetry indicator maps to MITRE ATT&CK T1016.",
+            "source_ref": "indicator--ccec5361-5b6d-43c3-a655-3d9c59041b97",
+            "target_ref": "attack-pattern--58b28107-f41c-4bd5-a0ed-62054f23c54b"
+        },
+        {
+            "type": "relationship",
+            "spec_version": "2.1",
+            "id": "relationship--0e018ac5-4821-43ac-9a38-2aa7e3e2654f",
+            "created_by_ref": "identity--5a96db46-4375-436a-b387-e4b5a43a3b63",
+            "created": "2026-12-11T10:06:19.520749Z",
+            "modified": "2026-12-11T10:06:19.520749Z",
+            "relationship_type": "indicates",
+            "description": "Validated telemetry indicator maps to MITRE ATT&CK T1547.001.",
+            "source_ref": "indicator--16e0a6e4-1c94-4654-8fa3-11f50c44125a",
+            "target_ref": "attack-pattern--42f37d33-2efc-4194-8c0b-d05874726563"
+        },
+        {
+            "type": "relationship",
+            "spec_version": "2.1",
+            "id": "relationship--22c9884f-2823-4852-b44f-d6ae82b39714",
+            "created_by_ref": "identity--5a96db46-4375-436a-b387-e4b5a43a3b63",
+            "created": "2026-12-11T10:06:19.525752Z",
+            "modified": "2026-12-11T10:06:19.525752Z",
+            "relationship_type": "indicates",
+            "description": "Validated telemetry indicator maps to MITRE ATT&CK T1071.001.",
+            "source_ref": "indicator--a474fe98-6b9c-4d6c-a0a2-e982b6896db8",
+            "target_ref": "attack-pattern--d38f66b5-f133-45be-8b8f-3deef660d8b8"
+        }
+    ]
+}

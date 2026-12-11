@@ -1,0 +1,29 @@
+title: LSASS Memory Access via ProcDump Utility
+id: 9e2b7a14-5c8d-4f3b-a455-2e6f9d1b1004
+status: test
+description: Detects ProcDump binaries opening high-privilege handles (0x1fffff, 0x1410) to lsass.exe for credential memory dumping.
+author: Zulfikar (SOC AI Threat Hunting Team)
+date: 2026-12-11
+references:
+  - https://attack.mitre.org/techniques/T1003/001/
+tags:
+  - attack.credential_access
+  - attack.t1003.001
+logsource:
+  category: process_access
+  product: windows
+detection:
+  selection_target:
+    TargetImage|endswith: '\lsass.exe'
+  selection_source:
+    SourceImage|contains:
+      - 'procdump.exe'
+      - 'ProcDump64.exe'
+  selection_mask:
+    GrantedAccess:
+      - '0x1fffff'
+      - '0x1410'
+  condition: selection_target and selection_source and selection_mask
+falsepositives:
+  - Authorized incident response memory capture under change control
+level: critical

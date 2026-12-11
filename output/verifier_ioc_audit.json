@@ -1,0 +1,1027 @@
+{
+  "audit_source": "https://192.168.56.102:8089 (index=sysmon OR index=wineventlog)",
+  "live_splunk_events_scanned": 6350,
+  "hunts": {
+    "Hunt-01-Credential-Abuse": {
+      "total_audited": 43,
+      "confirmed_raw": 40,
+      "confirmed_b64": 0,
+      "analytical_mitre_tags": 1,
+      "hallucinated_or_not_found": 2,
+      "not_found_items": [
+        "0x1010",
+        "0x1438"
+      ],
+      "results": [
+        {
+          "category": "processes_and_binaries",
+          "entity": "lsass.exe",
+          "raw_event_count": 1768,
+          "decoded_b64_count": 0,
+          "whitespace_normalized_count": 0,
+          "verdict": "CONFIRMED",
+          "note": "Matched directly in raw Splunk events"
+        },
+        {
+          "category": "processes_and_binaries",
+          "entity": "rundll32.exe",
+          "raw_event_count": 30,
+          "decoded_b64_count": 0,
+          "whitespace_normalized_count": 0,
+          "verdict": "CONFIRMED",
+          "note": "Matched directly in raw Splunk events"
+        },
+        {
+          "category": "processes_and_binaries",
+          "entity": "MsMpEng.exe",
+          "raw_event_count": 1428,
+          "decoded_b64_count": 0,
+          "whitespace_normalized_count": 0,
+          "verdict": "CONFIRMED",
+          "note": "Matched directly in raw Splunk events"
+        },
+        {
+          "category": "processes_and_binaries",
+          "entity": "svchost.exe",
+          "raw_event_count": 573,
+          "decoded_b64_count": 0,
+          "whitespace_normalized_count": 0,
+          "verdict": "CONFIRMED",
+          "note": "Matched directly in raw Splunk events"
+        },
+        {
+          "category": "processes_and_binaries",
+          "entity": "services.exe",
+          "raw_event_count": 385,
+          "decoded_b64_count": 0,
+          "whitespace_normalized_count": 0,
+          "verdict": "CONFIRMED",
+          "note": "Matched directly in raw Splunk events"
+        },
+        {
+          "category": "processes_and_binaries",
+          "entity": "CompatTelRunner.exe",
+          "raw_event_count": 1431,
+          "decoded_b64_count": 0,
+          "whitespace_normalized_count": 0,
+          "verdict": "CONFIRMED",
+          "note": "Matched directly in raw Splunk events"
+        },
+        {
+          "category": "processes_and_binaries",
+          "entity": "MicrosoftEdgeUpdate.exe",
+          "raw_event_count": 7,
+          "decoded_b64_count": 0,
+          "whitespace_normalized_count": 0,
+          "verdict": "CONFIRMED",
+          "note": "Matched directly in raw Splunk events"
+        },
+        {
+          "category": "processes_and_binaries",
+          "entity": "VBoxService.exe",
+          "raw_event_count": 311,
+          "decoded_b64_count": 0,
+          "whitespace_normalized_count": 0,
+          "verdict": "CONFIRMED",
+          "note": "Matched directly in raw Splunk events"
+        },
+        {
+          "category": "processes_and_binaries",
+          "entity": "procdump.exe",
+          "raw_event_count": 11,
+          "decoded_b64_count": 0,
+          "whitespace_normalized_count": 0,
+          "verdict": "CONFIRMED",
+          "note": "Matched directly in raw Splunk events"
+        },
+        {
+          "category": "processes_and_binaries",
+          "entity": "ProcDump64.exe",
+          "raw_event_count": 8,
+          "decoded_b64_count": 0,
+          "whitespace_normalized_count": 0,
+          "verdict": "CONFIRMED",
+          "note": "Matched directly in raw Splunk events"
+        },
+        {
+          "category": "processes_and_binaries",
+          "entity": "comsvcs.dll",
+          "raw_event_count": 4,
+          "decoded_b64_count": 0,
+          "whitespace_normalized_count": 0,
+          "verdict": "CONFIRMED",
+          "note": "Matched directly in raw Splunk events"
+        },
+        {
+          "category": "file_paths",
+          "entity": "C:\\AtomicRedTeam\\ExternalPayloads\\procdump.exe",
+          "raw_event_count": 6,
+          "decoded_b64_count": 0,
+          "whitespace_normalized_count": 0,
+          "verdict": "CONFIRMED",
+          "note": "Matched directly in raw Splunk events"
+        },
+        {
+          "category": "file_paths",
+          "entity": "C:\\Users\\ikaris88\\AppData\\Local\\Temp\\PDMD0FB.tmp\\ProcDump64.exe",
+          "raw_event_count": 7,
+          "decoded_b64_count": 0,
+          "whitespace_normalized_count": 0,
+          "verdict": "CONFIRMED",
+          "note": "Matched directly in raw Splunk events"
+        },
+        {
+          "category": "file_paths",
+          "entity": "C:\\Windows\\System32\\rundll32.exe",
+          "raw_event_count": 29,
+          "decoded_b64_count": 0,
+          "whitespace_normalized_count": 0,
+          "verdict": "CONFIRMED",
+          "note": "Matched directly in raw Splunk events"
+        },
+        {
+          "category": "file_paths",
+          "entity": "C:\\Program Files\\Windows Defender\\MsMpEng.exe",
+          "raw_event_count": 1425,
+          "decoded_b64_count": 0,
+          "whitespace_normalized_count": 0,
+          "verdict": "CONFIRMED",
+          "note": "Matched directly in raw Splunk events"
+        },
+        {
+          "category": "file_paths",
+          "entity": "C:\\Windows\\system32\\svchost.exe",
+          "raw_event_count": 570,
+          "decoded_b64_count": 0,
+          "whitespace_normalized_count": 0,
+          "verdict": "CONFIRMED",
+          "note": "Matched directly in raw Splunk events"
+        },
+        {
+          "category": "file_paths",
+          "entity": "C:\\Windows\\System32\\VBoxService.exe",
+          "raw_event_count": 300,
+          "decoded_b64_count": 0,
+          "whitespace_normalized_count": 0,
+          "verdict": "CONFIRMED",
+          "note": "Matched directly in raw Splunk events"
+        },
+        {
+          "category": "file_paths",
+          "entity": "C:\\Program Files (x86)\\Microsoft\\EdgeUpdate\\MicrosoftEdgeUpdate.exe",
+          "raw_event_count": 6,
+          "decoded_b64_count": 0,
+          "whitespace_normalized_count": 0,
+          "verdict": "CONFIRMED",
+          "note": "Matched directly in raw Splunk events"
+        },
+        {
+          "category": "file_paths",
+          "entity": "C:\\Windows\\system32\\CompatTelRunner.exe",
+          "raw_event_count": 1431,
+          "decoded_b64_count": 0,
+          "whitespace_normalized_count": 0,
+          "verdict": "CONFIRMED",
+          "note": "Matched directly in raw Splunk events"
+        },
+        {
+          "category": "file_paths",
+          "entity": "C:\\Windows\\system32\\services.exe",
+          "raw_event_count": 302,
+          "decoded_b64_count": 0,
+          "whitespace_normalized_count": 0,
+          "verdict": "CONFIRMED",
+          "note": "Matched directly in raw Splunk events"
+        },
+        {
+          "category": "file_paths",
+          "entity": "C:\\Users\\ikaris88\\AppData\\Local\\Temp\\PDMD0FB.tmp\\",
+          "raw_event_count": 7,
+          "decoded_b64_count": 0,
+          "whitespace_normalized_count": 0,
+          "verdict": "CONFIRMED",
+          "note": "Matched directly in raw Splunk events"
+        },
+        {
+          "category": "file_paths",
+          "entity": "C:\\Windows\\System32\\svchost.exe",
+          "raw_event_count": 570,
+          "decoded_b64_count": 0,
+          "whitespace_normalized_count": 0,
+          "verdict": "CONFIRMED",
+          "note": "Matched directly in raw Splunk events"
+        },
+        {
+          "category": "usernames",
+          "entity": "WIN10-TARGET\\ikaris88",
+          "raw_event_count": 559,
+          "decoded_b64_count": 0,
+          "whitespace_normalized_count": 0,
+          "verdict": "CONFIRMED",
+          "note": "Matched directly in raw Splunk events"
+        },
+        {
+          "category": "usernames",
+          "entity": "NT AUTHORITY\\SYSTEM",
+          "raw_event_count": 3790,
+          "decoded_b64_count": 0,
+          "whitespace_normalized_count": 0,
+          "verdict": "CONFIRMED",
+          "note": "Matched directly in raw Splunk events"
+        },
+        {
+          "category": "usernames",
+          "entity": "NT AUTHORITY\\NETWORK SERVICE",
+          "raw_event_count": 10,
+          "decoded_b64_count": 0,
+          "whitespace_normalized_count": 0,
+          "verdict": "CONFIRMED",
+          "note": "Matched directly in raw Splunk events"
+        },
+        {
+          "category": "usernames",
+          "entity": "ikaris88",
+          "raw_event_count": 816,
+          "decoded_b64_count": 0,
+          "whitespace_normalized_count": 0,
+          "verdict": "CONFIRMED",
+          "note": "Matched directly in raw Splunk events"
+        },
+        {
+          "category": "access_masks",
+          "entity": "0x1000",
+          "raw_event_count": 1636,
+          "decoded_b64_count": 0,
+          "whitespace_normalized_count": 0,
+          "verdict": "CONFIRMED",
+          "note": "Exact <Data Name=\"GrantedAccess\"> match in raw Sysmon EID 10"
+        },
+        {
+          "category": "access_masks",
+          "entity": "0x1410",
+          "raw_event_count": 13,
+          "decoded_b64_count": 0,
+          "whitespace_normalized_count": 0,
+          "verdict": "CONFIRMED",
+          "note": "Exact <Data Name=\"GrantedAccess\"> match in raw Sysmon EID 10"
+        },
+        {
+          "category": "access_masks",
+          "entity": "0x101000",
+          "raw_event_count": 12,
+          "decoded_b64_count": 0,
+          "whitespace_normalized_count": 0,
+          "verdict": "CONFIRMED",
+          "note": "Exact <Data Name=\"GrantedAccess\"> match in raw Sysmon EID 10"
+        },
+        {
+          "category": "access_masks",
+          "entity": "0x1fffff",
+          "raw_event_count": 7,
+          "decoded_b64_count": 0,
+          "whitespace_normalized_count": 0,
+          "verdict": "CONFIRMED",
+          "note": "Exact <Data Name=\"GrantedAccess\"> match in raw Sysmon EID 10"
+        },
+        {
+          "category": "access_masks",
+          "entity": "0x1400",
+          "raw_event_count": 90,
+          "decoded_b64_count": 0,
+          "whitespace_normalized_count": 0,
+          "verdict": "CONFIRMED",
+          "note": "Exact <Data Name=\"GrantedAccess\"> match in raw Sysmon EID 10"
+        },
+        {
+          "category": "access_masks",
+          "entity": "0x100000",
+          "raw_event_count": 1,
+          "decoded_b64_count": 0,
+          "whitespace_normalized_count": 0,
+          "verdict": "CONFIRMED",
+          "note": "Exact <Data Name=\"GrantedAccess\"> match in raw Sysmon EID 10"
+        },
+        {
+          "category": "access_masks",
+          "entity": "0x3000",
+          "raw_event_count": 1,
+          "decoded_b64_count": 0,
+          "whitespace_normalized_count": 0,
+          "verdict": "CONFIRMED",
+          "note": "Exact <Data Name=\"GrantedAccess\"> match in raw Sysmon EID 10"
+        },
+        {
+          "category": "access_masks",
+          "entity": "0x1010",
+          "raw_event_count": 0,
+          "decoded_b64_count": 0,
+          "whitespace_normalized_count": 0,
+          "verdict": "HALLUCINATED / NOT_FOUND",
+          "note": "0 exact GrantedAccess matches in live Splunk (general LSASS mask cited by LLM, not observed in telemetry)"
+        },
+        {
+          "category": "access_masks",
+          "entity": "0x1438",
+          "raw_event_count": 0,
+          "decoded_b64_count": 0,
+          "whitespace_normalized_count": 0,
+          "verdict": "HALLUCINATED / NOT_FOUND",
+          "note": "0 exact GrantedAccess matches in live Splunk (general LSASS mask cited by LLM, not observed in telemetry)"
+        },
+        {
+          "category": "command_substrings",
+          "entity": "comsvcs.dll, MiniDump",
+          "raw_event_count": 2,
+          "decoded_b64_count": 0,
+          "whitespace_normalized_count": 0,
+          "verdict": "CONFIRMED",
+          "note": "Matched directly in raw Splunk events"
+        },
+        {
+          "category": "command_substrings",
+          "entity": "comsvcs.dll",
+          "raw_event_count": 4,
+          "decoded_b64_count": 0,
+          "whitespace_normalized_count": 0,
+          "verdict": "CONFIRMED",
+          "note": "Matched directly in raw Splunk events"
+        },
+        {
+          "category": "command_substrings",
+          "entity": "MiniDump",
+          "raw_event_count": 3,
+          "decoded_b64_count": 0,
+          "whitespace_normalized_count": 0,
+          "verdict": "CONFIRMED",
+          "note": "Matched directly in raw Splunk events"
+        },
+        {
+          "category": "command_substrings",
+          "entity": "Atomic Red Team",
+          "raw_event_count": 6,
+          "decoded_b64_count": 0,
+          "whitespace_normalized_count": 0,
+          "verdict": "CONFIRMED",
+          "note": "Matched directly in raw Splunk events"
+        },
+        {
+          "category": "mitre_techniques",
+          "entity": "T1003.001",
+          "raw_event_count": 2,
+          "decoded_b64_count": 0,
+          "whitespace_normalized_count": 0,
+          "verdict": "CONFIRMED",
+          "note": "Present in raw Sysmon RuleName / CommandLine"
+        },
+        {
+          "category": "mitre_techniques",
+          "entity": "T1078.003",
+          "raw_event_count": 0,
+          "decoded_b64_count": 0,
+          "whitespace_normalized_count": 0,
+          "verdict": "ANALYTICAL_CLASSIFICATION",
+          "note": "Analytical MITRE ATT&CK technique tag (not a raw log literal)"
+        },
+        {
+          "category": "mitre_techniques",
+          "entity": "T1218.011",
+          "raw_event_count": 3,
+          "decoded_b64_count": 0,
+          "whitespace_normalized_count": 0,
+          "verdict": "CONFIRMED",
+          "note": "Present in raw Sysmon RuleName / CommandLine"
+        },
+        {
+          "category": "mitre_techniques",
+          "entity": "T1110",
+          "raw_event_count": 1,
+          "decoded_b64_count": 0,
+          "whitespace_normalized_count": 0,
+          "verdict": "CONFIRMED",
+          "note": "Present in raw Sysmon RuleName / CommandLine"
+        }
+      ]
+    },
+    "Hunt-02-C2-Beaconing": {
+      "total_audited": 13,
+      "confirmed_raw": 12,
+      "confirmed_b64": 0,
+      "analytical_mitre_tags": 1,
+      "hallucinated_or_not_found": 0,
+      "not_found_items": [],
+      "results": [
+        {
+          "category": "ips",
+          "entity": "192.168.56.102",
+          "raw_event_count": 24,
+          "decoded_b64_count": 0,
+          "whitespace_normalized_count": 0,
+          "verdict": "CONFIRMED",
+          "note": "Boundary-matched IP in raw Splunk events"
+        },
+        {
+          "category": "ips",
+          "entity": "150.171.110.97",
+          "raw_event_count": 27,
+          "decoded_b64_count": 0,
+          "whitespace_normalized_count": 0,
+          "verdict": "CONFIRMED",
+          "note": "Boundary-matched IP in raw Splunk events"
+        },
+        {
+          "category": "ips",
+          "entity": "104.83.198.44",
+          "raw_event_count": 11,
+          "decoded_b64_count": 0,
+          "whitespace_normalized_count": 0,
+          "verdict": "CONFIRMED",
+          "note": "Boundary-matched IP in raw Splunk events"
+        },
+        {
+          "category": "ports",
+          "entity": "8000",
+          "raw_event_count": 16,
+          "decoded_b64_count": 0,
+          "whitespace_normalized_count": 0,
+          "verdict": "CONFIRMED",
+          "note": "Exact <Data Name=\"DestinationPort/SourcePort\"> match in raw Sysmon EID 3"
+        },
+        {
+          "category": "ports",
+          "entity": "443",
+          "raw_event_count": 45,
+          "decoded_b64_count": 0,
+          "whitespace_normalized_count": 0,
+          "verdict": "CONFIRMED",
+          "note": "Exact <Data Name=\"DestinationPort/SourcePort\"> match in raw Sysmon EID 3"
+        },
+        {
+          "category": "domains",
+          "entity": "raw.githubusercontent.com",
+          "raw_event_count": 9,
+          "decoded_b64_count": 0,
+          "whitespace_normalized_count": 0,
+          "verdict": "CONFIRMED",
+          "note": "Matched directly in raw Splunk events"
+        },
+        {
+          "category": "domains",
+          "entity": "codeload.github.com",
+          "raw_event_count": 3,
+          "decoded_b64_count": 0,
+          "whitespace_normalized_count": 0,
+          "verdict": "CONFIRMED",
+          "note": "Matched directly in raw Splunk events"
+        },
+        {
+          "category": "domains",
+          "entity": "cdn.oneget.org",
+          "raw_event_count": 3,
+          "decoded_b64_count": 0,
+          "whitespace_normalized_count": 0,
+          "verdict": "CONFIRMED",
+          "note": "Matched directly in raw Splunk events"
+        },
+        {
+          "category": "domains",
+          "entity": "www.powershellgallery.com",
+          "raw_event_count": 3,
+          "decoded_b64_count": 0,
+          "whitespace_normalized_count": 0,
+          "verdict": "CONFIRMED",
+          "note": "Matched directly in raw Splunk events"
+        },
+        {
+          "category": "processes_and_binaries",
+          "entity": "powershell.exe",
+          "raw_event_count": 686,
+          "decoded_b64_count": 0,
+          "whitespace_normalized_count": 0,
+          "verdict": "CONFIRMED",
+          "note": "Matched directly in raw Splunk events"
+        },
+        {
+          "category": "mitre_techniques",
+          "entity": "T1071.001",
+          "raw_event_count": 0,
+          "decoded_b64_count": 0,
+          "whitespace_normalized_count": 0,
+          "verdict": "ANALYTICAL_CLASSIFICATION",
+          "note": "Analytical MITRE ATT&CK technique tag (not a raw log literal)"
+        },
+        {
+          "category": "mitre_techniques",
+          "entity": "T1059.001",
+          "raw_event_count": 15,
+          "decoded_b64_count": 0,
+          "whitespace_normalized_count": 0,
+          "verdict": "CONFIRMED",
+          "note": "Present in raw Sysmon RuleName / CommandLine"
+        },
+        {
+          "category": "mitre_techniques",
+          "entity": "T1105",
+          "raw_event_count": 4,
+          "decoded_b64_count": 0,
+          "whitespace_normalized_count": 0,
+          "verdict": "CONFIRMED",
+          "note": "Present in raw Sysmon RuleName / CommandLine"
+        }
+      ]
+    },
+    "Hunt-03-LOLBin-AI": {
+      "total_audited": 53,
+      "confirmed_raw": 49,
+      "confirmed_b64": 3,
+      "analytical_mitre_tags": 1,
+      "hallucinated_or_not_found": 0,
+      "not_found_items": [],
+      "results": [
+        {
+          "category": "processes_and_binaries",
+          "entity": "vboxservice.exe",
+          "raw_event_count": 311,
+          "decoded_b64_count": 0,
+          "whitespace_normalized_count": 0,
+          "verdict": "CONFIRMED",
+          "note": "Matched directly in raw Splunk events"
+        },
+        {
+          "category": "processes_and_binaries",
+          "entity": "powershell.exe",
+          "raw_event_count": 686,
+          "decoded_b64_count": 0,
+          "whitespace_normalized_count": 0,
+          "verdict": "CONFIRMED",
+          "note": "Matched directly in raw Splunk events"
+        },
+        {
+          "category": "processes_and_binaries",
+          "entity": "cmd.exe",
+          "raw_event_count": 215,
+          "decoded_b64_count": 0,
+          "whitespace_normalized_count": 0,
+          "verdict": "CONFIRMED",
+          "note": "Matched directly in raw Splunk events"
+        },
+        {
+          "category": "processes_and_binaries",
+          "entity": "splunkd.exe",
+          "raw_event_count": 387,
+          "decoded_b64_count": 0,
+          "whitespace_normalized_count": 0,
+          "verdict": "CONFIRMED",
+          "note": "Matched directly in raw Splunk events"
+        },
+        {
+          "category": "processes_and_binaries",
+          "entity": "splunk.exe",
+          "raw_event_count": 140,
+          "decoded_b64_count": 0,
+          "whitespace_normalized_count": 0,
+          "verdict": "CONFIRMED",
+          "note": "Matched directly in raw Splunk events"
+        },
+        {
+          "category": "processes_and_binaries",
+          "entity": "AtomicRedTeam.exe",
+          "raw_event_count": 3,
+          "decoded_b64_count": 0,
+          "whitespace_normalized_count": 0,
+          "verdict": "CONFIRMED",
+          "note": "Matched directly in raw Splunk events"
+        },
+        {
+          "category": "processes_and_binaries",
+          "entity": "reg.exe",
+          "raw_event_count": 8,
+          "decoded_b64_count": 0,
+          "whitespace_normalized_count": 0,
+          "verdict": "CONFIRMED",
+          "note": "Matched directly in raw Splunk events"
+        },
+        {
+          "category": "processes_and_binaries",
+          "entity": "lsass-comsvcs.dmp",
+          "raw_event_count": 4,
+          "decoded_b64_count": 0,
+          "whitespace_normalized_count": 0,
+          "verdict": "CONFIRMED",
+          "note": "Matched directly in raw Splunk events"
+        },
+        {
+          "category": "processes_and_binaries",
+          "entity": "comsvcs.dll",
+          "raw_event_count": 4,
+          "decoded_b64_count": 0,
+          "whitespace_normalized_count": 0,
+          "verdict": "CONFIRMED",
+          "note": "Matched directly in raw Splunk events"
+        },
+        {
+          "category": "processes_and_binaries",
+          "entity": "csrss.exe",
+          "raw_event_count": 9,
+          "decoded_b64_count": 0,
+          "whitespace_normalized_count": 0,
+          "verdict": "CONFIRMED",
+          "note": "Matched directly in raw Splunk events"
+        },
+        {
+          "category": "processes_and_binaries",
+          "entity": "notepad.exe",
+          "raw_event_count": 2,
+          "decoded_b64_count": 0,
+          "whitespace_normalized_count": 0,
+          "verdict": "CONFIRMED",
+          "note": "Matched directly in raw Splunk events"
+        },
+        {
+          "category": "processes_and_binaries",
+          "entity": "systeminfo.exe",
+          "raw_event_count": 2,
+          "decoded_b64_count": 0,
+          "whitespace_normalized_count": 0,
+          "verdict": "CONFIRMED",
+          "note": "Matched directly in raw Splunk events"
+        },
+        {
+          "category": "processes_and_binaries",
+          "entity": "ipconfig.exe",
+          "raw_event_count": 1,
+          "decoded_b64_count": 0,
+          "whitespace_normalized_count": 0,
+          "verdict": "CONFIRMED",
+          "note": "Matched directly in raw Splunk events"
+        },
+        {
+          "category": "processes_and_binaries",
+          "entity": "whoami.exe",
+          "raw_event_count": 28,
+          "decoded_b64_count": 0,
+          "whitespace_normalized_count": 0,
+          "verdict": "CONFIRMED",
+          "note": "Matched directly in raw Splunk events"
+        },
+        {
+          "category": "processes_and_binaries",
+          "entity": "msiexec.exe",
+          "raw_event_count": 156,
+          "decoded_b64_count": 0,
+          "whitespace_normalized_count": 0,
+          "verdict": "CONFIRMED",
+          "note": "Matched directly in raw Splunk events"
+        },
+        {
+          "category": "processes_and_binaries",
+          "entity": "rundll32.exe",
+          "raw_event_count": 30,
+          "decoded_b64_count": 0,
+          "whitespace_normalized_count": 0,
+          "verdict": "CONFIRMED",
+          "note": "Matched directly in raw Splunk events"
+        },
+        {
+          "category": "processes_and_binaries",
+          "entity": "mavinject.exe",
+          "raw_event_count": 2,
+          "decoded_b64_count": 0,
+          "whitespace_normalized_count": 0,
+          "verdict": "CONFIRMED",
+          "note": "Matched directly in raw Splunk events"
+        },
+        {
+          "category": "file_paths",
+          "entity": "C:\\Path\\AtomicRedTeam.exe",
+          "raw_event_count": 3,
+          "decoded_b64_count": 0,
+          "whitespace_normalized_count": 0,
+          "verdict": "CONFIRMED",
+          "note": "Matched directly in raw Splunk events"
+        },
+        {
+          "category": "file_paths",
+          "entity": "C:\\Path\\",
+          "raw_event_count": 3,
+          "decoded_b64_count": 0,
+          "whitespace_normalized_count": 0,
+          "verdict": "CONFIRMED",
+          "note": "Matched directly in raw Splunk events"
+        },
+        {
+          "category": "usernames",
+          "entity": "NT SERVICE\\SplunkForwarder",
+          "raw_event_count": 437,
+          "decoded_b64_count": 0,
+          "whitespace_normalized_count": 0,
+          "verdict": "CONFIRMED",
+          "note": "Matched directly in raw Splunk events"
+        },
+        {
+          "category": "usernames",
+          "entity": "WIN10-TARGET\\ikaris88",
+          "raw_event_count": 559,
+          "decoded_b64_count": 0,
+          "whitespace_normalized_count": 0,
+          "verdict": "CONFIRMED",
+          "note": "Matched directly in raw Splunk events"
+        },
+        {
+          "category": "usernames",
+          "entity": "NT AUTHORITY\\SYSTEM",
+          "raw_event_count": 3790,
+          "decoded_b64_count": 0,
+          "whitespace_normalized_count": 0,
+          "verdict": "CONFIRMED",
+          "note": "Matched directly in raw Splunk events"
+        },
+        {
+          "category": "usernames",
+          "entity": "WIN10-TARGET\\Administrator",
+          "raw_event_count": 239,
+          "decoded_b64_count": 0,
+          "whitespace_normalized_count": 0,
+          "verdict": "CONFIRMED",
+          "note": "Matched directly in raw Splunk events"
+        },
+        {
+          "category": "usernames",
+          "entity": "ikaris88",
+          "raw_event_count": 816,
+          "decoded_b64_count": 0,
+          "whitespace_normalized_count": 0,
+          "verdict": "CONFIRMED",
+          "note": "Matched directly in raw Splunk events"
+        },
+        {
+          "category": "registry_paths",
+          "entity": "HKCU\\SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Run",
+          "raw_event_count": 4,
+          "decoded_b64_count": 0,
+          "whitespace_normalized_count": 0,
+          "verdict": "CONFIRMED",
+          "note": "Matched directly in raw Splunk events"
+        },
+        {
+          "category": "registry_paths",
+          "entity": "\\SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Run\\",
+          "raw_event_count": 4,
+          "decoded_b64_count": 0,
+          "whitespace_normalized_count": 0,
+          "verdict": "CONFIRMED",
+          "note": "Matched directly in raw Splunk events"
+        },
+        {
+          "category": "registry_paths",
+          "entity": "\\SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\RunOnce\\",
+          "raw_event_count": 6,
+          "decoded_b64_count": 0,
+          "whitespace_normalized_count": 0,
+          "verdict": "CONFIRMED",
+          "note": "Matched directly in raw Splunk events"
+        },
+        {
+          "category": "command_substrings",
+          "entity": "REG ADD",
+          "raw_event_count": 2,
+          "decoded_b64_count": 0,
+          "whitespace_normalized_count": 0,
+          "verdict": "CONFIRMED",
+          "note": "Matched directly in raw Splunk events"
+        },
+        {
+          "category": "command_substrings",
+          "entity": "REG DELETE",
+          "raw_event_count": 2,
+          "decoded_b64_count": 0,
+          "whitespace_normalized_count": 0,
+          "verdict": "CONFIRMED",
+          "note": "Matched directly in raw Splunk events"
+        },
+        {
+          "category": "command_substrings",
+          "entity": "Remove-Item $env:TEMP\\lsass-comsvcs.dmp",
+          "raw_event_count": 1,
+          "decoded_b64_count": 0,
+          "whitespace_normalized_count": 0,
+          "verdict": "CONFIRMED",
+          "note": "Matched directly in raw Splunk events"
+        },
+        {
+          "category": "command_substrings",
+          "entity": "Remove-Item $env:TEMP\\lsass-comsvcs.dmp -ErrorAction Ignore",
+          "raw_event_count": 1,
+          "decoded_b64_count": 0,
+          "whitespace_normalized_count": 0,
+          "verdict": "CONFIRMED",
+          "note": "Matched directly in raw Splunk events"
+        },
+        {
+          "category": "command_substrings",
+          "entity": "Get-Service SplunkForwarder",
+          "raw_event_count": 3,
+          "decoded_b64_count": 0,
+          "whitespace_normalized_count": 0,
+          "verdict": "CONFIRMED",
+          "note": "Matched directly in raw Splunk events"
+        },
+        {
+          "category": "command_substrings",
+          "entity": "\\\\VBOXSVR\\lab-repo\\scripts\\setup-windows",
+          "raw_event_count": 0,
+          "decoded_b64_count": 3,
+          "whitespace_normalized_count": 0,
+          "verdict": "CONFIRMED_VIA_BASE64_DECODE",
+          "note": "Matched inside UTF-16LE decoded -EncodedCommand payload in raw Splunk"
+        },
+        {
+          "category": "command_substrings",
+          "entity": "Select-String",
+          "raw_event_count": 4,
+          "decoded_b64_count": 0,
+          "whitespace_normalized_count": 0,
+          "verdict": "CONFIRMED",
+          "note": "Matched directly in raw Splunk events"
+        },
+        {
+          "category": "command_substrings",
+          "entity": "New-ScheduledTaskAction",
+          "raw_event_count": 1,
+          "decoded_b64_count": 0,
+          "whitespace_normalized_count": 0,
+          "verdict": "CONFIRMED",
+          "note": "Matched directly in raw Splunk events"
+        },
+        {
+          "category": "command_substrings",
+          "entity": "C:\\AtomicRedTeam\\invoke-atomicredteam",
+          "raw_event_count": 8,
+          "decoded_b64_count": 0,
+          "whitespace_normalized_count": 0,
+          "verdict": "CONFIRMED",
+          "note": "Matched directly in raw Splunk events"
+        },
+        {
+          "category": "command_substrings",
+          "entity": "C:\\AtomicRedTeam\\atomics\\T1059.001",
+          "raw_event_count": 0,
+          "decoded_b64_count": 1,
+          "whitespace_normalized_count": 0,
+          "verdict": "CONFIRMED_VIA_BASE64_DECODE",
+          "note": "Matched inside UTF-16LE decoded -EncodedCommand payload in raw Splunk"
+        },
+        {
+          "category": "command_substrings",
+          "entity": "Write-Host \"=== T1055.001 ===",
+          "raw_event_count": 0,
+          "decoded_b64_count": 1,
+          "whitespace_normalized_count": 0,
+          "verdict": "CONFIRMED_VIA_BASE64_DECODE",
+          "note": "Matched inside UTF-16LE decoded -EncodedCommand payload in raw Splunk"
+        },
+        {
+          "category": "command_substrings",
+          "entity": "ipconfig /all",
+          "raw_event_count": 5,
+          "decoded_b64_count": 0,
+          "whitespace_normalized_count": 0,
+          "verdict": "CONFIRMED",
+          "note": "Matched directly in raw Splunk events"
+        },
+        {
+          "category": "command_substrings",
+          "entity": "grpconv -o",
+          "raw_event_count": 3,
+          "decoded_b64_count": 0,
+          "whitespace_normalized_count": 0,
+          "verdict": "CONFIRMED",
+          "note": "Matched directly in raw Splunk events"
+        },
+        {
+          "category": "command_substrings",
+          "entity": "comsvcs.dll",
+          "raw_event_count": 4,
+          "decoded_b64_count": 0,
+          "whitespace_normalized_count": 0,
+          "verdict": "CONFIRMED",
+          "note": "Matched directly in raw Splunk events"
+        },
+        {
+          "category": "command_substrings",
+          "entity": "MiniDump",
+          "raw_event_count": 3,
+          "decoded_b64_count": 0,
+          "whitespace_normalized_count": 0,
+          "verdict": "CONFIRMED",
+          "note": "Matched directly in raw Splunk events"
+        },
+        {
+          "category": "command_substrings",
+          "entity": "MsXml2",
+          "raw_event_count": 2,
+          "decoded_b64_count": 0,
+          "whitespace_normalized_count": 0,
+          "verdict": "CONFIRMED",
+          "note": "Matched directly in raw Splunk events"
+        },
+        {
+          "category": "command_substrings",
+          "entity": "Atomic Red Team",
+          "raw_event_count": 6,
+          "decoded_b64_count": 0,
+          "whitespace_normalized_count": 0,
+          "verdict": "CONFIRMED",
+          "note": "Matched directly in raw Splunk events"
+        },
+        {
+          "category": "command_substrings",
+          "entity": "lsass-comsvcs.dmp",
+          "raw_event_count": 4,
+          "decoded_b64_count": 0,
+          "whitespace_normalized_count": 0,
+          "verdict": "CONFIRMED",
+          "note": "Matched directly in raw Splunk events"
+        },
+        {
+          "category": "mitre_techniques",
+          "entity": "T1059.001",
+          "raw_event_count": 15,
+          "decoded_b64_count": 0,
+          "whitespace_normalized_count": 0,
+          "verdict": "CONFIRMED",
+          "note": "Present in raw Sysmon RuleName / CommandLine"
+        },
+        {
+          "category": "mitre_techniques",
+          "entity": "T1055.001",
+          "raw_event_count": 7,
+          "decoded_b64_count": 0,
+          "whitespace_normalized_count": 0,
+          "verdict": "CONFIRMED",
+          "note": "Present in raw Sysmon RuleName / CommandLine"
+        },
+        {
+          "category": "mitre_techniques",
+          "entity": "T1547.001",
+          "raw_event_count": 5,
+          "decoded_b64_count": 0,
+          "whitespace_normalized_count": 0,
+          "verdict": "CONFIRMED",
+          "note": "Present in raw Sysmon RuleName / CommandLine"
+        },
+        {
+          "category": "mitre_techniques",
+          "entity": "T1003.001",
+          "raw_event_count": 2,
+          "decoded_b64_count": 0,
+          "whitespace_normalized_count": 0,
+          "verdict": "CONFIRMED",
+          "note": "Present in raw Sysmon RuleName / CommandLine"
+        },
+        {
+          "category": "mitre_techniques",
+          "entity": "T1055",
+          "raw_event_count": 44,
+          "decoded_b64_count": 0,
+          "whitespace_normalized_count": 0,
+          "verdict": "CONFIRMED",
+          "note": "Present in raw Sysmon RuleName / CommandLine"
+        },
+        {
+          "category": "mitre_techniques",
+          "entity": "T1082",
+          "raw_event_count": 2,
+          "decoded_b64_count": 0,
+          "whitespace_normalized_count": 0,
+          "verdict": "CONFIRMED",
+          "note": "Present in raw Sysmon RuleName / CommandLine"
+        },
+        {
+          "category": "mitre_techniques",
+          "entity": "T1016",
+          "raw_event_count": 1,
+          "decoded_b64_count": 0,
+          "whitespace_normalized_count": 0,
+          "verdict": "CONFIRMED",
+          "note": "Present in raw Sysmon RuleName / CommandLine"
+        },
+        {
+          "category": "mitre_techniques",
+          "entity": "T1033",
+          "raw_event_count": 0,
+          "decoded_b64_count": 0,
+          "whitespace_normalized_count": 0,
+          "verdict": "ANALYTICAL_CLASSIFICATION",
+          "note": "Analytical MITRE ATT&CK technique tag (not a raw log literal)"
+        }
+      ]
+    }
+  },
+  "summary": {
+    "total_entities_audited": 109,
+    "confirmed_raw": 101,
+    "confirmed_via_base64_decode": 3,
+    "analytical_mitre_tags": 3,
+    "hallucinated_or_not_found": 2
+  }
+}

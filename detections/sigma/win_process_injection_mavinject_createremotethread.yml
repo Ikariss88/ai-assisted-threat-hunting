@@ -1,0 +1,27 @@
+title: Process Injection via Mavinject CreateRemoteThread
+id: 4f1e8c32-7a6b-4e9d-b344-1d2c5e8a1003
+status: test
+description: Detects cross-process remote thread creation originating from mavinject.exe targeting user processes such as notepad.exe.
+author: Zulfikar (SOC AI Threat Hunting Team)
+date: 2026-12-11
+references:
+  - https://attack.mitre.org/techniques/T1055/001/
+tags:
+  - attack.defense_evasion
+  - attack.privilege_escalation
+  - attack.t1055.001
+logsource:
+  category: create_remote_thread
+  product: windows
+detection:
+  selection_source:
+    SourceImage|endswith: '\mavinject.exe'
+  selection_target:
+    TargetImage|endswith: '\notepad.exe'
+  filter_vbox:
+    SourceImage|endswith: '\VBoxTray.exe'
+    TargetImage|endswith: '\csrss.exe'
+  condition: selection_source and selection_target and not filter_vbox
+falsepositives:
+  - Legitimate Microsoft App-V package virtualization hooks
+level: critical

@@ -1,0 +1,78 @@
+{
+  "hunt": "Hunt-02-C2-Beaconing",
+  "data_source": "csv_snapshot:hunt02_network_beaconing.csv",
+  "total_rows": 117,
+  "event_codes": {
+    "3": 63,
+    "22": 54
+  },
+  "beacon_candidate": {
+    "Process": "powershell.exe",
+    "Image": "C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\powershell.exe",
+    "DestinationIp": "192.168.56.102",
+    "DestinationPort": "8000",
+    "Connections": 16,
+    "SessionDeltas": 14,
+    "MeanIntervalSec": 4.071,
+    "StdDevSec": 0.267,
+    "CV": 0.0656,
+    "MinSec": 4.0,
+    "MaxSec": 5.0
+  },
+  "gemini_model": "gemini-3.5-flash",
+  "gemini_calls": [
+    {
+      "timestamp": "2026-12-11T10:17:46.172154+00:00",
+      "model": "gemini-3.5-flash",
+      "prompt_chars": 3465,
+      "response_chars": 6221,
+      "latency_sec": 23.478
+    }
+  ],
+  "total_gemini_latency_sec": 23.478,
+  "ioc_validation": [
+    {
+      "ioc": "192.168.56.102",
+      "status": "CONFIRMED",
+      "match_count": 17,
+      "source": "raw_logs"
+    },
+    {
+      "ioc": "8000",
+      "status": "CONFIRMED",
+      "match_count": 16,
+      "source": "raw_logs"
+    },
+    {
+      "ioc": "powershell.exe",
+      "status": "CONFIRMED",
+      "match_count": 75,
+      "source": "raw_logs"
+    },
+    {
+      "ioc": "150.171.110.97",
+      "status": "CONFIRMED",
+      "match_count": 21,
+      "source": "raw_logs"
+    },
+    {
+      "ioc": "raw.githubusercontent.com",
+      "status": "CONFIRMED",
+      "match_count": 6,
+      "source": "raw_logs"
+    },
+    {
+      "ioc": "203.0.113.99",
+      "status": "HALLUCINATED / NOT_FOUND",
+      "match_count": 0,
+      "source": "ai_suggestion"
+    }
+  ],
+  "finding_validation_metrics": {
+    "total_claims": 4,
+    "confirmed": 3,
+    "hallucinated": 1,
+    "ai_precision_pct": 75.0
+  },
+  "visualization": "visualizations/hunt02_c2_beaconing.png"
+}

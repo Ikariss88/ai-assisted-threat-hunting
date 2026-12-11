@@ -1,0 +1,25 @@
+title: PowerShell MsXml2 Download Cradle and IEX Execution
+id: 8b9d2e41-3f5a-4d7c-8e22-9b6a4c2f1002
+status: test
+description: Detects powershell.exe invoking MsXml2.ServerXmlHttp download cradles paired with IEX execution.
+author: Zulfikar (SOC AI Threat Hunting Team)
+date: 2026-12-11
+references:
+  - https://attack.mitre.org/techniques/T1059/001/
+tags:
+  - attack.execution
+  - attack.t1059.001
+logsource:
+  category: process_creation
+  product: windows
+detection:
+  selection_img:
+    Image|endswith: '\powershell.exe'
+  selection_cradle:
+    CommandLine|contains: 'MsXml2.ServerXmlHttp'
+  selection_exec:
+    CommandLine|contains: 'IEX'
+  condition: selection_img and selection_cradle and selection_exec
+falsepositives:
+  - Internal software bootstrapper scripts downloading signed modules
+level: high

@@ -1,0 +1,32 @@
+title: Privileged Account Logon and Credential Abuse Correlation
+id: 1a7c3e95-4b8d-4a6c-8f00-7e5f2b4d1009
+status: test
+description: Detects failed logons (4625), explicit credential usage (4648), or special privilege assignments (4672) correlated with suspicious user activity.
+author: Zulfikar (SOC AI Threat Hunting Team)
+date: 2026-12-11
+references:
+  - https://attack.mitre.org/techniques/T1078/003/
+  - https://attack.mitre.org/techniques/T1110/
+tags:
+  - attack.defense_evasion
+  - attack.persistence
+  - attack.privilege_escalation
+  - attack.credential_access
+  - attack.t1078.003
+  - attack.t1110
+logsource:
+  product: windows
+  service: security
+detection:
+  selection_events:
+    EventID:
+      - 4624
+      - 4625
+      - 4648
+      - 4672
+  filter_machine_accounts:
+    TargetUserName|endswith: '$'
+  condition: selection_events and not filter_machine_accounts
+falsepositives:
+  - Scheduled administrative tasks and normal interactive administrator logons
+level: medium

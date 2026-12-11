@@ -1,0 +1,26 @@
+title: LSASS Memory Dump via Rundll32 and Comsvcs.dll
+id: 7a5d9c61-2e4f-4b8a-9c66-3f1e7b4c1005
+status: test
+description: Detects rundll32.exe accessing lsass.exe with MiniDump privileges or executing comsvcs.dll MiniDump from command line.
+author: Zulfikar (SOC AI Threat Hunting Team)
+date: 2026-12-11
+references:
+  - https://attack.mitre.org/techniques/T1003/001/
+tags:
+  - attack.credential_access
+  - attack.t1003.001
+logsource:
+  category: process_access
+  product: windows
+detection:
+  selection:
+    TargetImage|endswith: '\lsass.exe'
+    SourceImage|endswith: '\rundll32.exe'
+    GrantedAccess:
+      - '0x1410'
+      - '0x1fffff'
+    CallTrace|contains: 'comsvcs.dll'
+  condition: selection
+falsepositives:
+  - Rare crash dump diagnostics invoking comsvcs.dll manually
+level: critical

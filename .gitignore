@@ -1,0 +1,25 @@
+# Secrets & Local Environment
+.env
+.env.local
+*secret*
+*token*
+*credentials*
+*.key
+*.pem
+
+# Python Virtual Environments & Bytecode
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS & Editor Artifacts
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+*.tmp

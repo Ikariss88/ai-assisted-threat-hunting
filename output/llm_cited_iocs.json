@@ -1,0 +1,356 @@
+{
+  "generated_from": "executed_notebooks_gemini_markdown_outputs",
+  "model": "gemini-3.5-flash",
+  "hunts": {
+    "Hunt-01-Credential-Abuse": {
+      "notebook": "notebooks/Hunt-01-Credential-Abuse.ipynb",
+      "data_source": "splunk_live",
+      "splunk_rows": 2324,
+      "gemini_output_cells": [
+        5,
+        7
+      ],
+      "gemini_response_chars": [
+        5851,
+        6402
+      ],
+      "entities": {
+        "ips": [],
+        "ports": [],
+        "domains": [],
+        "processes_and_binaries": [
+          "lsass.exe",
+          "rundll32.exe",
+          "MsMpEng.exe",
+          "svchost.exe",
+          "services.exe",
+          "CompatTelRunner.exe",
+          "MicrosoftEdgeUpdate.exe",
+          "VBoxService.exe",
+          "procdump.exe",
+          "ProcDump64.exe",
+          "comsvcs.dll"
+        ],
+        "file_paths": [
+          "C:\\AtomicRedTeam\\ExternalPayloads\\procdump.exe",
+          "C:\\Users\\ikaris88\\AppData\\Local\\Temp\\PDMD0FB.tmp\\ProcDump64.exe",
+          "C:\\Windows\\System32\\rundll32.exe",
+          "C:\\Program Files\\Windows Defender\\MsMpEng.exe",
+          "C:\\Windows\\system32\\svchost.exe",
+          "C:\\Windows\\System32\\VBoxService.exe",
+          "C:\\Program Files (x86)\\Microsoft\\EdgeUpdate\\MicrosoftEdgeUpdate.exe",
+          "C:\\Windows\\system32\\CompatTelRunner.exe",
+          "C:\\Windows\\system32\\services.exe",
+          "C:\\Users\\ikaris88\\AppData\\Local\\Temp\\PDMD0FB.tmp\\",
+          "C:\\Windows\\System32\\svchost.exe"
+        ],
+        "usernames": [
+          "WIN10-TARGET\\ikaris88",
+          "NT AUTHORITY\\SYSTEM",
+          "NT AUTHORITY\\NETWORK SERVICE",
+          "ikaris88"
+        ],
+        "registry_paths": [],
+        "access_masks": [
+          "0x1000",
+          "0x1410",
+          "0x101000",
+          "0x1fffff",
+          "0x1400",
+          "0x100000",
+          "0x3000",
+          "0x1010",
+          "0x1438"
+        ],
+        "command_substrings": [
+          "comsvcs.dll, MiniDump",
+          "comsvcs.dll",
+          "MiniDump",
+          "Atomic Red Team"
+        ],
+        "mitre_techniques": [
+          "T1003.001",
+          "T1078.003",
+          "T1218.011",
+          "T1110"
+        ],
+        "all_cited_entities": [
+          "lsass.exe",
+          "rundll32.exe",
+          "MsMpEng.exe",
+          "svchost.exe",
+          "services.exe",
+          "CompatTelRunner.exe",
+          "MicrosoftEdgeUpdate.exe",
+          "VBoxService.exe",
+          "procdump.exe",
+          "ProcDump64.exe",
+          "comsvcs.dll",
+          "C:\\AtomicRedTeam\\ExternalPayloads\\procdump.exe",
+          "C:\\Users\\ikaris88\\AppData\\Local\\Temp\\PDMD0FB.tmp\\ProcDump64.exe",
+          "C:\\Windows\\System32\\rundll32.exe",
+          "C:\\Program Files\\Windows Defender\\MsMpEng.exe",
+          "C:\\Windows\\system32\\svchost.exe",
+          "C:\\Windows\\System32\\VBoxService.exe",
+          "C:\\Program Files (x86)\\Microsoft\\EdgeUpdate\\MicrosoftEdgeUpdate.exe",
+          "C:\\Windows\\system32\\CompatTelRunner.exe",
+          "C:\\Windows\\system32\\services.exe",
+          "C:\\Users\\ikaris88\\AppData\\Local\\Temp\\PDMD0FB.tmp\\",
+          "C:\\Windows\\System32\\svchost.exe",
+          "WIN10-TARGET\\ikaris88",
+          "NT AUTHORITY\\SYSTEM",
+          "NT AUTHORITY\\NETWORK SERVICE",
+          "ikaris88",
+          "0x1000",
+          "0x1410",
+          "0x101000",
+          "0x1fffff",
+          "0x1400",
+          "0x100000",
+          "0x3000",
+          "0x1010",
+          "0x1438",
+          "comsvcs.dll, MiniDump",
+          "MiniDump",
+          "Atomic Red Team",
+          "T1003.001",
+          "T1078.003",
+          "T1218.011",
+          "T1110"
+        ]
+      },
+      "entity_counts": {
+        "ips": 0,
+        "ports": 0,
+        "domains": 0,
+        "processes_and_binaries": 11,
+        "file_paths": 11,
+        "usernames": 4,
+        "registry_paths": 0,
+        "access_masks": 9,
+        "command_substrings": 4,
+        "mitre_techniques": 4,
+        "all_cited_entities": 42
+      }
+    },
+    "Hunt-02-C2-Beaconing": {
+      "notebook": "notebooks/Hunt-02-C2-Beaconing.ipynb",
+      "data_source": "splunk_live",
+      "splunk_rows": 117,
+      "gemini_output_cells": [
+        5
+      ],
+      "gemini_response_chars": [
+        5958
+      ],
+      "entities": {
+        "ips": [
+          "192.168.56.102",
+          "150.171.110.97",
+          "104.83.198.44"
+        ],
+        "ports": [
+          "8000",
+          "443"
+        ],
+        "domains": [
+          "raw.githubusercontent.com",
+          "codeload.github.com",
+          "cdn.oneget.org",
+          "www.powershellgallery.com"
+        ],
+        "processes_and_binaries": [
+          "powershell.exe"
+        ],
+        "file_paths": [],
+        "usernames": [],
+        "registry_paths": [],
+        "access_masks": [],
+        "command_substrings": [],
+        "mitre_techniques": [
+          "T1071.001",
+          "T1059.001",
+          "T1105"
+        ],
+        "all_cited_entities": [
+          "192.168.56.102",
+          "150.171.110.97",
+          "104.83.198.44",
+          "8000",
+          "443",
+          "raw.githubusercontent.com",
+          "codeload.github.com",
+          "cdn.oneget.org",
+          "www.powershellgallery.com",
+          "powershell.exe",
+          "T1071.001",
+          "T1059.001",
+          "T1105"
+        ]
+      },
+      "entity_counts": {
+        "ips": 3,
+        "ports": 2,
+        "domains": 4,
+        "processes_and_binaries": 1,
+        "file_paths": 0,
+        "usernames": 0,
+        "registry_paths": 0,
+        "access_masks": 0,
+        "command_substrings": 0,
+        "mitre_techniques": 3,
+        "all_cited_entities": 13
+      }
+    },
+    "Hunt-03-LOLBin-AI": {
+      "notebook": "notebooks/Hunt-03-LOLBin-AI.ipynb",
+      "data_source": "splunk_live",
+      "splunk_rows": 2480,
+      "gemini_output_cells": [
+        5,
+        7
+      ],
+      "gemini_response_chars": [
+        2488,
+        6664
+      ],
+      "entities": {
+        "ips": [],
+        "ports": [],
+        "domains": [],
+        "processes_and_binaries": [
+          "vboxservice.exe",
+          "powershell.exe",
+          "cmd.exe",
+          "splunkd.exe",
+          "splunk.exe",
+          "AtomicRedTeam.exe",
+          "reg.exe",
+          "lsass-comsvcs.dmp",
+          "comsvcs.dll",
+          "csrss.exe",
+          "notepad.exe",
+          "systeminfo.exe",
+          "ipconfig.exe",
+          "whoami.exe",
+          "msiexec.exe",
+          "rundll32.exe",
+          "mavinject.exe"
+        ],
+        "file_paths": [
+          "C:\\Path\\AtomicRedTeam.exe",
+          "C:\\Path\\"
+        ],
+        "usernames": [
+          "NT SERVICE\\SplunkForwarder",
+          "WIN10-TARGET\\ikaris88",
+          "NT AUTHORITY\\SYSTEM",
+          "WIN10-TARGET\\Administrator",
+          "ikaris88"
+        ],
+        "registry_paths": [
+          "HKCU\\SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Run",
+          "\\SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Run\\",
+          "\\SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\RunOnce\\"
+        ],
+        "access_masks": [],
+        "command_substrings": [
+          "REG ADD",
+          "REG DELETE",
+          "Remove-Item $env:TEMP\\lsass-comsvcs.dmp",
+          "Remove-Item $env:TEMP\\lsass-comsvcs.dmp -ErrorAction Ignore",
+          "Get-Service SplunkForwarder",
+          "\\\\VBOXSVR\\lab-repo\\scripts\\setup-windows",
+          "Select-String",
+          "New-ScheduledTaskAction",
+          "C:\\AtomicRedTeam\\invoke-atomicredteam",
+          "C:\\AtomicRedTeam\\atomics\\T1059.001",
+          "Write-Host \"=== T1055.001 ===",
+          "ipconfig /all",
+          "grpconv -o",
+          "comsvcs.dll",
+          "MiniDump",
+          "MsXml2",
+          "Atomic Red Team",
+          "lsass-comsvcs.dmp"
+        ],
+        "mitre_techniques": [
+          "T1059.001",
+          "T1055.001",
+          "T1547.001",
+          "T1003.001",
+          "T1055",
+          "T1082",
+          "T1016",
+          "T1033"
+        ],
+        "all_cited_entities": [
+          "vboxservice.exe",
+          "powershell.exe",
+          "cmd.exe",
+          "splunkd.exe",
+          "splunk.exe",
+          "AtomicRedTeam.exe",
+          "reg.exe",
+          "lsass-comsvcs.dmp",
+          "comsvcs.dll",
+          "csrss.exe",
+          "notepad.exe",
+          "systeminfo.exe",
+          "ipconfig.exe",
+          "whoami.exe",
+          "msiexec.exe",
+          "rundll32.exe",
+          "mavinject.exe",
+          "C:\\Path\\AtomicRedTeam.exe",
+          "C:\\Path\\",
+          "NT SERVICE\\SplunkForwarder",
+          "WIN10-TARGET\\ikaris88",
+          "NT AUTHORITY\\SYSTEM",
+          "WIN10-TARGET\\Administrator",
+          "ikaris88",
+          "HKCU\\SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Run",
+          "\\SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Run\\",
+          "\\SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\RunOnce\\",
+          "REG ADD",
+          "REG DELETE",
+          "Remove-Item $env:TEMP\\lsass-comsvcs.dmp",
+          "Remove-Item $env:TEMP\\lsass-comsvcs.dmp -ErrorAction Ignore",
+          "Get-Service SplunkForwarder",
+          "\\\\VBOXSVR\\lab-repo\\scripts\\setup-windows",
+          "Select-String",
+          "New-ScheduledTaskAction",
+          "C:\\AtomicRedTeam\\invoke-atomicredteam",
+          "C:\\AtomicRedTeam\\atomics\\T1059.001",
+          "Write-Host \"=== T1055.001 ===",
+          "ipconfig /all",
+          "grpconv -o",
+          "MiniDump",
+          "MsXml2",
+          "Atomic Red Team",
+          "T1059.001",
+          "T1055.001",
+          "T1547.001",
+          "T1003.001",
+          "T1055",
+          "T1082",
+          "T1016",
+          "T1033"
+        ]
+      },
+      "entity_counts": {
+        "ips": 0,
+        "ports": 0,
+        "domains": 0,
+        "processes_and_binaries": 17,
+        "file_paths": 2,
+        "usernames": 5,
+        "registry_paths": 3,
+        "access_masks": 0,
+        "command_substrings": 18,
+        "mitre_techniques": 8,
+        "all_cited_entities": 51
+      }
+    }
+  }
+}

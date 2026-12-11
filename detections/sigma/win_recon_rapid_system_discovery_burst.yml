@@ -1,0 +1,32 @@
+title: Rapid System Discovery Enumeration Burst
+id: 3d8e1b54-9a7c-4e2f-8d77-4a2b6c9e1006
+status: test
+description: Detects execution of Windows discovery utilities (whoami.exe, systeminfo.exe, ipconfig.exe) verified in host telemetry.
+author: Zulfikar (SOC AI Threat Hunting Team)
+date: 2026-12-11
+references:
+  - https://attack.mitre.org/techniques/T1082/
+  - https://attack.mitre.org/techniques/T1016/
+tags:
+  - attack.discovery
+  - attack.t1082
+  - attack.t1016
+  - attack.t1033
+logsource:
+  category: process_creation
+  product: windows
+detection:
+  selection_tools:
+    Image|endswith:
+      - '\whoami.exe'
+      - '\systeminfo.exe'
+      - '\ipconfig.exe'
+  selection_chained:
+    CommandLine|contains:
+      - 'whoami'
+      - 'systeminfo'
+      - 'ipconfig /all'
+  condition: selection_tools or selection_chained
+falsepositives:
+  - IT helpdesk diagnostics or automated asset inventory scripts
+level: medium

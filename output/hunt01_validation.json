@@ -1,0 +1,82 @@
+{
+  "hunt": "Hunt-01-Credential-Abuse",
+  "data_source": "splunk_live",
+  "total_rows": 2324,
+  "event_codes": {
+    "10": 1760,
+    "4624": 247,
+    "4672": 235,
+    "4648": 77,
+    "4625": 5
+  },
+  "ikaris88_lsass_events": 5,
+  "gemini_model": "gemini-3.5-flash",
+  "gemini_calls": [
+    {
+      "timestamp": "2026-12-11T03:21:02.298141+00:00",
+      "model": "gemini-3.5-flash",
+      "prompt_chars": 2852,
+      "response_chars": 5851,
+      "latency_sec": 16.568
+    },
+    {
+      "timestamp": "2026-12-11T03:21:35.795603+00:00",
+      "model": "gemini-3.5-flash",
+      "prompt_chars": 1855,
+      "response_chars": 6402,
+      "latency_sec": 33.467
+    }
+  ],
+  "total_gemini_latency_sec": 50.035,
+  "ioc_validation": [
+    {
+      "ioc": "procdump.exe",
+      "status": "CONFIRMED",
+      "match_count": 1,
+      "source": "raw_logs"
+    },
+    {
+      "ioc": "ProcDump64.exe",
+      "status": "CONFIRMED",
+      "match_count": 2,
+      "source": "raw_logs"
+    },
+    {
+      "ioc": "rundll32.exe",
+      "status": "CONFIRMED",
+      "match_count": 2,
+      "source": "raw_logs"
+    },
+    {
+      "ioc": "0x1fffff",
+      "status": "CONFIRMED",
+      "match_count": 7,
+      "source": "raw_logs"
+    },
+    {
+      "ioc": "0x1410",
+      "status": "CONFIRMED",
+      "match_count": 13,
+      "source": "raw_logs"
+    },
+    {
+      "ioc": "WIN10-TARGET\\ikaris88",
+      "status": "CONFIRMED",
+      "match_count": 5,
+      "source": "raw_logs"
+    },
+    {
+      "ioc": "mimikatz_ghost.exe",
+      "status": "HALLUCINATED / NOT_FOUND",
+      "match_count": 0,
+      "source": "ai_suggestion"
+    }
+  ],
+  "finding_validation_metrics": {
+    "total_claims": 5,
+    "confirmed": 4,
+    "hallucinated": 1,
+    "ai_precision_pct": 80.0
+  },
+  "visualization": "visualizations/hunt01_auth_heatmap.png"
+}
